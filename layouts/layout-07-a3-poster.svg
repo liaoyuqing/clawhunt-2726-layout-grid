@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="303mm" height="426mm" viewBox="0 0 303 426" role="img" aria-label="P-A3-Poster-297x420mm">
+<title>P-A3-Poster-297x420mm</title>
+<desc>P-A3-Poster-297x420mm layout grid demo, unit mm, 6 columns, gutter 6, baseline 5</desc>
+<defs>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#bfb4a0" stroke-width="0.7"/></pattern>
+</defs>
+<rect x="0" y="0" width="303" height="426" fill="#ddd5c6"/>
+<rect x="3" y="3" width="297" height="420" fill="#ffffff"/>
+<rect x="3" y="3" width="297" height="420" fill="none" stroke="#8a7f6b" stroke-width="0.3" stroke-dasharray="2 1.4" data-role="trim-line"/>
+<rect x="13" y="13" width="277" height="400" fill="none" stroke="#b08968" stroke-width="0.35" stroke-dasharray="3 1.6" data-role="safe-line"/>
+<rect x="23" y="23" width="37.833" height="380" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="66.833" y="23" width="37.833" height="380" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="110.667" y="23" width="37.833" height="380" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="154.5" y="23" width="37.833" height="380" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="198.333" y="23" width="37.833" height="380" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="242.167" y="23" width="37.833" height="380" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<line x1="23" y1="23" x2="280" y2="23" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="28" x2="280" y2="28" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="33" x2="280" y2="33" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="38" x2="280" y2="38" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="43" x2="280" y2="43" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="48" x2="280" y2="48" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="53" x2="280" y2="53" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="58" x2="280" y2="58" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="63" x2="280" y2="63" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="68" x2="280" y2="68" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="73" x2="280" y2="73" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="78" x2="280" y2="78" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="83" x2="280" y2="83" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="88" x2="280" y2="88" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="93" x2="280" y2="93" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="98" x2="280" y2="98" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="103" x2="280" y2="103" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="108" x2="280" y2="108" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="113" x2="280" y2="113" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="118" x2="280" y2="118" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="123" x2="280" y2="123" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="128" x2="280" y2="128" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="133" x2="280" y2="133" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="138" x2="280" y2="138" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="143" x2="280" y2="143" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="148" x2="280" y2="148" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="153" x2="280" y2="153" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="158" x2="280" y2="158" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="163" x2="280" y2="163" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="168" x2="280" y2="168" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="173" x2="280" y2="173" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="178" x2="280" y2="178" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="183" x2="280" y2="183" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="188" x2="280" y2="188" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="193" x2="280" y2="193" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="198" x2="280" y2="198" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="203" x2="280" y2="203" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="208" x2="280" y2="208" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="213" x2="280" y2="213" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="218" x2="280" y2="218" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="223" x2="280" y2="223" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="228" x2="280" y2="228" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="233" x2="280" y2="233" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="238" x2="280" y2="238" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="243" x2="280" y2="243" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="248" x2="280" y2="248" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="253" x2="280" y2="253" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="258" x2="280" y2="258" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="263" x2="280" y2="263" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="268" x2="280" y2="268" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="273" x2="280" y2="273" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="278" x2="280" y2="278" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="283" x2="280" y2="283" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="288" x2="280" y2="288" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="293" x2="280" y2="293" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="298" x2="280" y2="298" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="303" x2="280" y2="303" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="308" x2="280" y2="308" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="313" x2="280" y2="313" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="318" x2="280" y2="318" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="323" x2="280" y2="323" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="328" x2="280" y2="328" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="333" x2="280" y2="333" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="338" x2="280" y2="338" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="343" x2="280" y2="343" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="348" x2="280" y2="348" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="353" x2="280" y2="353" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="358" x2="280" y2="358" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="363" x2="280" y2="363" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="368" x2="280" y2="368" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="373" x2="280" y2="373" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="378" x2="280" y2="378" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="383" x2="280" y2="383" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="388" x2="280" y2="388" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="393" x2="280" y2="393" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="398" x2="280" y2="398" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="23" y1="403" x2="280" y2="403" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<rect x="23" y="23" width="257" height="380" fill="none" stroke="#2f6f5e" stroke-width="0.35" opacity="0.55" data-role="content-frame"/>
+<g data-role="logo" data-col="1" data-span="2" data-row="0" data-rows="5" data-x="23" data-y="23" data-w="81.667" data-h="25">
+<rect x="23" y="31.3" width="8.4" height="8.4" rx="1.344" fill="#2f6f5e" data-role="logo-mark"/>
+<text x="35.8" y="38.22" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="8" fill="#1c1c1a" font-weight="700" text-anchor="start" data-role="logo" letter-spacing="0.48">NEXUS</text>
+</g>
+<g data-role="kicker" data-col="1" data-span="6" data-row="10" data-rows="2" data-x="23" data-y="73" data-w="257" data-h="10">
+<text x="23" y="80.2" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="3.4" fill="#2f6f5e" font-weight="600" text-anchor="start" data-role="kicker" letter-spacing="0.408">OPEN DAY 2026</text>
+</g>
+<g data-role="title" data-col="1" data-span="6" data-row="14" data-rows="14" data-x="23" data-y="93" data-w="257" data-h="70">
+<text x="23" y="120.3" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" fill="#1c1c1a" font-weight="700" text-anchor="start" data-role="title">城市会员</text>
+<text x="23" y="155.3" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" fill="#1c1c1a" font-weight="700" text-anchor="start" data-role="title">开放日</text>
+</g>
+<g data-role="body" data-col="1" data-span="4" data-row="32" data-rows="4" data-x="23" data-y="183" data-w="169.333" data-h="20">
+<text x="23" y="190.2" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="4.2" fill="#6b6355" font-weight="400" text-anchor="start" data-role="body">9 月 20 日 · 中庭会员客厅</text>
+<text x="23" y="200.2" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="4.2" fill="#6b6355" font-weight="400" text-anchor="start" data-role="body">面向 100 家会员企业开放</text>
+</g>
+<g data-role="image" data-col="1" data-span="6" data-row="46" data-rows="20" data-x="23" data-y="253" data-w="257" data-h="100">
+<rect x="23" y="253" width="257" height="100" fill="#eae3d5" stroke="#b9ae9a" stroke-width="0.8" data-role="image"/>
+<rect x="23" y="253" width="257" height="100" fill="#eae3d5" stroke="#b9ae9a" stroke-width="0.8" data-role="image"/>
+<text x="151.5" y="304.428" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="4.2" fill="#5f5749" font-weight="600" text-anchor="middle" data-role="image-label" letter-spacing="0.336">OPEN DAY 06</text>
+<path d="M 23 257 L 23 253 L 27 253" fill="none" stroke="#2f6f5e" stroke-width="1.2" opacity="0.8"/>
+<path d="M 276 257 L 276 253 L 280 253" fill="none" stroke="#2f6f5e" stroke-width="1.2" opacity="0.8"/>
+<path d="M 23 353 L 23 349 L 27 349" fill="none" stroke="#2f6f5e" stroke-width="1.2" opacity="0.8"/>
+<path d="M 276 353 L 276 349 L 280 349" fill="none" stroke="#2f6f5e" stroke-width="1.2" opacity="0.8"/>
+</g>
+<g data-role="caption" data-col="1" data-span="6" data-row="66" data-rows="2" data-x="23" data-y="353" data-w="257" data-h="10">
+<text x="23" y="360.2" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="3.2" fill="#6b6355" font-weight="400" text-anchor="start" data-role="caption">图 06 · 开放日主视觉（虚构）</text>
+</g>
+<g data-role="footer" data-col="1" data-span="6" data-row="70" data-rows="3" data-x="23" data-y="373" data-w="257" data-h="15">
+<line x1="23" y1="373" x2="280" y2="373" stroke="#6b6355" stroke-width="0.6" opacity="0.5"/>
+<text x="23" y="383.8" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="3.2" fill="#6b6355" font-weight="400" text-anchor="start" data-role="footer">example.com · 版式网格示范</text>
+</g>
+<text x="0.6" y="1.767" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="1.86" fill="#7a3e2f" font-weight="600" text-anchor="start" data-role="annotation">出血 3 mm</text>
+<text x="302.4" y="1.767" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="1.86" fill="#7a3e2f" font-weight="600" text-anchor="end" data-role="annotation">成品 297 × 420 mm</text>
+<text x="280" y="12.45" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="1.86" fill="#8a5a2b" font-weight="600" text-anchor="end" data-role="annotation">安全区 10 mm</text>
+<text x="280" y="402.3" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="1.86" fill="#2f6f5e" font-weight="600" text-anchor="end" data-role="annotation">版心 257 × 380 mm</text>
+<text x="23" y="402.3" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="1.86" fill="#6b6355" font-weight="400" text-anchor="start" data-role="annotation">页边距 20/20 mm</text>
+</svg>

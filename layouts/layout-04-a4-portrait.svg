@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216mm" height="303mm" viewBox="0 0 216 303" role="img" aria-label="P-A4-Portrait-210x297mm">
+<title>P-A4-Portrait-210x297mm</title>
+<desc>P-A4-Portrait-210x297mm layout grid demo, unit mm, 6 columns, gutter 4, baseline 3</desc>
+<defs>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#bfb4a0" stroke-width="0.7"/></pattern>
+</defs>
+<rect x="0" y="0" width="216" height="303" fill="#ddd5c6"/>
+<rect x="3" y="3" width="210" height="297" fill="#ffffff"/>
+<rect x="3" y="3" width="210" height="297" fill="none" stroke="#8a7f6b" stroke-width="0.3" stroke-dasharray="2 1.4" data-role="trim-line"/>
+<rect x="8" y="8" width="200" height="287" fill="none" stroke="#b08968" stroke-width="0.35" stroke-dasharray="3 1.6" data-role="safe-line"/>
+<rect x="15" y="18" width="27.667" height="267" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="46.667" y="18" width="27.667" height="267" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="78.333" y="18" width="27.667" height="267" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="110" y="18" width="27.667" height="267" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="141.667" y="18" width="27.667" height="267" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="173.333" y="18" width="27.667" height="267" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<line x1="15" y1="18" x2="201" y2="18" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="21" x2="201" y2="21" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="24" x2="201" y2="24" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="27" x2="201" y2="27" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="30" x2="201" y2="30" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="33" x2="201" y2="33" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="36" x2="201" y2="36" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="39" x2="201" y2="39" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="42" x2="201" y2="42" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="45" x2="201" y2="45" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="48" x2="201" y2="48" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="51" x2="201" y2="51" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="54" x2="201" y2="54" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="57" x2="201" y2="57" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="60" x2="201" y2="60" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="63" x2="201" y2="63" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="66" x2="201" y2="66" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="69" x2="201" y2="69" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="72" x2="201" y2="72" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="75" x2="201" y2="75" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="78" x2="201" y2="78" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="81" x2="201" y2="81" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="84" x2="201" y2="84" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="87" x2="201" y2="87" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="90" x2="201" y2="90" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="93" x2="201" y2="93" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="96" x2="201" y2="96" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="99" x2="201" y2="99" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="102" x2="201" y2="102" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="105" x2="201" y2="105" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="108" x2="201" y2="108" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="111" x2="201" y2="111" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="114" x2="201" y2="114" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="117" x2="201" y2="117" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="120" x2="201" y2="120" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="123" x2="201" y2="123" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="126" x2="201" y2="126" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="129" x2="201" y2="129" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="132" x2="201" y2="132" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="135" x2="201" y2="135" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="138" x2="201" y2="138" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="141" x2="201" y2="141" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="144" x2="201" y2="144" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="147" x2="201" y2="147" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="150" x2="201" y2="150" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="153" x2="201" y2="153" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="156" x2="201" y2="156" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="159" x2="201" y2="159" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="162" x2="201" y2="162" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="165" x2="201" y2="165" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="168" x2="201" y2="168" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="171" x2="201" y2="171" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="174" x2="201" y2="174" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="177" x2="201" y2="177" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="180" x2="201" y2="180" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="183" x2="201" y2="183" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="186" x2="201" y2="186" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="189" x2="201" y2="189" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="192" x2="201" y2="192" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="195" x2="201" y2="195" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="198" x2="201" y2="198" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="201" x2="201" y2="201" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="204" x2="201" y2="204" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="207" x2="201" y2="207" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="210" x2="201" y2="210" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="213" x2="201" y2="213" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="216" x2="201" y2="216" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="219" x2="201" y2="219" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="222" x2="201" y2="222" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="225" x2="201" y2="225" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="228" x2="201" y2="228" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="231" x2="201" y2="231" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="234" x2="201" y2="234" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="237" x2="201" y2="237" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="240" x2="201" y2="240" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="243" x2="201" y2="243" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="246" x2="201" y2="246" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="249" x2="201" y2="249" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="252" x2="201" y2="252" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="255" x2="201" y2="255" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="258" x2="201" y2="258" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="261" x2="201" y2="261" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="264" x2="201" y2="264" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="267" x2="201" y2="267" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="270" x2="201" y2="270" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="273" x2="201" y2="273" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="276" x2="201" y2="276" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="279" x2="201" y2="279" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="282" x2="201" y2="282" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<line x1="15" y1="285" x2="201" y2="285" stroke="#2f6f5e" stroke-width="0.12" opacity="0.12" data-kind="baseline"/>
+<rect x="15" y="18" width="186" height="267" fill="none" stroke="#2f6f5e" stroke-width="0.35" opacity="0.55" data-role="content-frame"/>
+<g data-role="logo" data-col="1" data-span="2" data-row="0" data-rows="4" data-x="15" data-y="18" data-w="59.333" data-h="12">
+<rect x="15" y="21.375" width="5.25" height="5.25" rx="0.84" fill="#2f6f5e" data-role="logo-mark"/>
+<text x="23" y="25.7" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="5" fill="#1c1c1a" font-weight="700" text-anchor="start" data-role="logo" letter-spacing="0.3">NEXUS</text>
+</g>
+<g data-role="kicker" data-col="1" data-span="6" data-row="8" data-rows="2" data-x="15" data-y="42" data-w="186" data-h="6">
+<text x="15" y="46.32" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="2.4" fill="#2f6f5e" font-weight="600" text-anchor="start" data-role="kicker" letter-spacing="0.288">ANNUAL REPORT</text>
+</g>
+<g data-role="title" data-col="1" data-span="6" data-row="12" data-rows="10" data-x="15" data-y="54" data-w="186" data-h="30">
+<text x="15" y="65.7" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.7" fill="#1c1c1a" font-weight="700" text-anchor="start" data-role="title">会员空间</text>
+<text x="15" y="80.7" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.7" fill="#1c1c1a" font-weight="700" text-anchor="start" data-role="title">年度报告</text>
+</g>
+<g data-role="body" data-col="1" data-span="3" data-row="26" data-rows="7" data-x="15" data-y="96" data-w="91" data-h="21">
+<text x="15" y="101.04" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="3.2" fill="#6b6355" font-weight="400" text-anchor="start" data-role="body">2026 年，会员网络从 100 家空间</text>
+<text x="15" y="108.04" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="3.2" fill="#6b6355" font-weight="400" text-anchor="start" data-role="body">扩展到 128 家，资源对接次数</text>
+<text x="15" y="115.04" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="3.2" fill="#6b6355" font-weight="400" text-anchor="start" data-role="body">同比增长 42%。</text>
+</g>
+<g data-role="image" data-col="4" data-span="3" data-row="24" data-rows="28" data-x="110" data-y="90" data-w="91" data-h="84">
+<rect x="110" y="90" width="91" height="84" fill="#eae3d5" stroke="#b9ae9a" stroke-width="0.8" data-role="image"/>
+<rect x="110" y="90" width="91" height="84" fill="#eae3d5" stroke="#b9ae9a" stroke-width="0.8" data-role="image"/>
+<text x="155.5" y="133.088" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="3.2" fill="#5f5749" font-weight="600" text-anchor="middle" data-role="image-label" letter-spacing="0.256">REPORT 04</text>
+<path d="M 110 93.36 L 110 90 L 113.36 90" fill="none" stroke="#2f6f5e" stroke-width="1.2" opacity="0.8"/>
+<path d="M 197.64 93.36 L 197.64 90 L 201 90" fill="none" stroke="#2f6f5e" stroke-width="1.2" opacity="0.8"/>
+<path d="M 110 174 L 110 170.64 L 113.36 170.64" fill="none" stroke="#2f6f5e" stroke-width="1.2" opacity="0.8"/>
+<path d="M 197.64 174 L 197.64 170.64 L 201 170.64" fill="none" stroke="#2f6f5e" stroke-width="1.2" opacity="0.8"/>
+</g>
+<g data-role="caption" data-col="4" data-span="3" data-row="54" data-rows="2" data-x="110" data-y="180" data-w="91" data-h="6">
+<text x="110" y="184.32" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="2.4" fill="#6b6355" font-weight="400" text-anchor="start" data-role="caption">图 04 · 年度数据（虚构）</text>
+</g>
+<g data-role="body" data-col="1" data-span="6" data-row="60" data-rows="4" data-x="15" data-y="198" data-w="186" data-h="12">
+<text x="15" y="206.64" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="3.2" fill="#6b6355" font-weight="400" text-anchor="start" data-role="body">报告口径：以会员企业提交的有效对接记录为准，数据为虚构演示。</text>
+</g>
+<g data-role="footer" data-col="1" data-span="6" data-row="82" data-rows="3" data-x="15" data-y="264" data-w="186" data-h="9">
+<line x1="15" y1="264" x2="201" y2="264" stroke="#6b6355" stroke-width="0.6" opacity="0.5"/>
+<text x="15" y="270.48" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="2.4" fill="#6b6355" font-weight="400" text-anchor="start" data-role="footer">示例空间科技 · 2026</text>
+</g>
+<text x="0.6" y="1.767" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="1.86" fill="#7a3e2f" font-weight="600" text-anchor="start" data-role="annotation">出血 3 mm</text>
+<text x="215.4" y="1.767" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="1.86" fill="#7a3e2f" font-weight="600" text-anchor="end" data-role="annotation">成品 210 × 297 mm</text>
+<text x="201" y="7.45" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="1.86" fill="#8a5a2b" font-weight="600" text-anchor="end" data-role="annotation">安全区 5 mm</text>
+<text x="201" y="284.3" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="1.86" fill="#2f6f5e" font-weight="600" text-anchor="end" data-role="annotation">版心 186 × 267 mm</text>
+<text x="15" y="284.3" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="1.86" fill="#6b6355" font-weight="400" text-anchor="start" data-role="annotation">页边距 12/15 mm</text>
+</svg>

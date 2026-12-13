@@ -1,0 +1,159 @@
+# AC1
+PASS style-count | styles=8
+PASS surface-split | digital=3 print=5
+PASS unique-names | unique=8
+PASS name-size-desktop-1440 | name=D-Desktop-1440px-12col
+PASS params-desktop-1440 | canvas=1440 cols=12 gutter=24 margin=32
+PASS closure-desktop-1440 | closure=1440 canvas=1440
+PASS declared-column-desktop-1440 | declared=92.667 computed=92.667
+PASS declared-content-desktop-1440 | content=1376
+PASS baseline-desktop-1440 | rows=112 baseline=8
+PASS name-size-tablet-768 | name=D-Tablet-768px-8col
+PASS params-tablet-768 | canvas=768 cols=8 gutter=16 margin=24
+PASS closure-tablet-768 | closure=768 canvas=768
+PASS declared-column-tablet-768 | declared=76.0 computed=76
+PASS declared-content-tablet-768 | content=720
+PASS baseline-tablet-768 | rows=122 baseline=8
+PASS name-size-mobile-375 | name=D-Mobile-375px-4col
+PASS params-mobile-375 | canvas=375 cols=4 gutter=16 margin=16
+PASS closure-mobile-375 | closure=375 canvas=375
+PASS declared-column-mobile-375 | declared=73.75 computed=73.75
+PASS declared-content-mobile-375 | content=343
+PASS baseline-mobile-375 | rows=96 baseline=8
+PASS name-size-a4-portrait | name=P-A4-Portrait-210x297mm
+PASS unit-a4-portrait | unit=mm
+PASS trim-a4-portrait | trim=210x297
+PASS content-a4-portrait | content=186x267
+PASS closure-a4-portrait | canvas=216 trim=210 bleed=3
+PASS name-size-a4-landscape | name=P-A4-Landscape-297x210mm
+PASS unit-a4-landscape | unit=mm
+PASS trim-a4-landscape | trim=297x210
+PASS content-a4-landscape | content=267x186
+PASS closure-a4-landscape | canvas=303 trim=297 bleed=3
+PASS name-size-card-90x54 | name=P-Card-90x54mm
+PASS unit-card-90x54 | unit=mm
+PASS trim-card-90x54 | trim=90x54
+PASS content-card-90x54 | content=82x46
+PASS closure-card-90x54 | canvas=94 trim=90 bleed=2
+PASS name-size-a3-poster | name=P-A3-Poster-297x420mm
+PASS unit-a3-poster | unit=mm
+PASS trim-a3-poster | trim=297x420
+PASS content-a3-poster | content=257x380
+PASS closure-a3-poster | canvas=303 trim=297 bleed=3
+PASS name-size-rollup-800x2000 | name=P-Rollup-800x2000mm
+PASS unit-rollup-800x2000 | unit=mm
+PASS trim-rollup-800x2000 | trim=800x2000
+PASS content-rollup-800x2000 | content=720x1900
+PASS closure-rollup-800x2000 | canvas=820 trim=800 bleed=10
+# AC2
+PASS sample-count | samples=8
+PASS one-per-style | mapped=8
+PASS four-roles-layout-01-desktop-1440 | roles=body,caption,card,footer,image,kicker,logo,nav,title
+PASS svg-layout-01-desktop-1440 | path=layouts/layout-01-desktop-1440.svg
+PASS size-layout-01-desktop-1440 | expected-width=1440
+PASS columns-layout-01-desktop-1440 | columns-in-svg=12 expected=12
+PASS baseline-layout-01-desktop-1440 | baseline-lines=113 expected=113
+PASS no-overlap-layout-01-desktop-1440 | overlaps=0
+PASS spec-layout-01-desktop-1440 | path=layouts/specs/layout-01-desktop-1440.json
+PASS four-roles-layout-02-tablet-768 | roles=body,caption,card,footer,image,kicker,logo,title
+PASS svg-layout-02-tablet-768 | path=layouts/layout-02-tablet-768.svg
+PASS size-layout-02-tablet-768 | expected-width=768
+PASS columns-layout-02-tablet-768 | columns-in-svg=8 expected=8
+PASS baseline-layout-02-tablet-768 | baseline-lines=123 expected=123
+PASS no-overlap-layout-02-tablet-768 | overlaps=0
+PASS spec-layout-02-tablet-768 | path=layouts/specs/layout-02-tablet-768.json
+PASS four-roles-layout-03-mobile-375 | roles=body,caption,card,footer,image,kicker,logo,title
+PASS svg-layout-03-mobile-375 | path=layouts/layout-03-mobile-375.svg
+PASS size-layout-03-mobile-375 | expected-width=375
+PASS columns-layout-03-mobile-375 | columns-in-svg=4 expected=4
+PASS baseline-layout-03-mobile-375 | baseline-lines=97 expected=97
+PASS no-overlap-layout-03-mobile-375 | overlaps=0
+PASS spec-layout-03-mobile-375 | path=layouts/specs/layout-03-mobile-375.json
+PASS four-roles-layout-04-a4-portrait | roles=body,caption,footer,image,kicker,logo,title
+PASS svg-layout-04-a4-portrait | path=layouts/layout-04-a4-portrait.svg
+PASS size-layout-04-a4-portrait | expected-width=216mm
+PASS columns-layout-04-a4-portrait | columns-in-svg=6 expected=6
+PASS baseline-layout-04-a4-portrait | baseline-lines=90 expected=90
+PASS no-overlap-layout-04-a4-portrait | overlaps=0
+PASS spec-layout-04-a4-portrait | path=layouts/specs/layout-04-a4-portrait.json
+PASS four-roles-layout-05-a4-landscape | roles=body,caption,footer,image,kicker,logo,title
+PASS svg-layout-05-a4-landscape | path=layouts/layout-05-a4-landscape.svg
+PASS size-layout-05-a4-landscape | expected-width=303mm
+PASS columns-layout-05-a4-landscape | columns-in-svg=8 expected=8
+PASS baseline-layout-05-a4-landscape | baseline-lines=63 expected=63
+PASS no-overlap-layout-05-a4-landscape | overlaps=0
+PASS spec-layout-05-a4-landscape | path=layouts/specs/layout-05-a4-landscape.json
+PASS four-roles-layout-06-card-90x54 | roles=body,caption,image,logo,title
+PASS svg-layout-06-card-90x54 | path=layouts/layout-06-card-90x54.svg
+PASS size-layout-06-card-90x54 | expected-width=94mm
+PASS columns-layout-06-card-90x54 | columns-in-svg=4 expected=4
+PASS baseline-layout-06-card-90x54 | baseline-lines=24 expected=24
+PASS no-overlap-layout-06-card-90x54 | overlaps=0
+PASS spec-layout-06-card-90x54 | path=layouts/specs/layout-06-card-90x54.json
+PASS four-roles-layout-07-a3-poster | roles=body,caption,footer,image,kicker,logo,title
+PASS svg-layout-07-a3-poster | path=layouts/layout-07-a3-poster.svg
+PASS size-layout-07-a3-poster | expected-width=303mm
+PASS columns-layout-07-a3-poster | columns-in-svg=6 expected=6
+PASS baseline-layout-07-a3-poster | baseline-lines=77 expected=77
+PASS no-overlap-layout-07-a3-poster | overlaps=0
+PASS spec-layout-07-a3-poster | path=layouts/specs/layout-07-a3-poster.json
+PASS four-roles-layout-08-rollup-800x2000 | roles=body,caption,footer,image,kicker,logo,title
+PASS svg-layout-08-rollup-800x2000 | path=layouts/layout-08-rollup-800x2000.svg
+PASS size-layout-08-rollup-800x2000 | expected-width=820mm
+PASS columns-layout-08-rollup-800x2000 | columns-in-svg=4 expected=4
+PASS baseline-layout-08-rollup-800x2000 | baseline-lines=191 expected=191
+PASS no-overlap-layout-08-rollup-800x2000 | overlaps=0
+PASS spec-layout-08-rollup-800x2000 | path=layouts/specs/layout-08-rollup-800x2000.json
+# AC3
+PASS row-count | rows=8
+PASS values | values=[4, 8, 12, 16, 24, 32, 48, 64]
+PASS multiples-of-4 | non_multiples=[]
+PASS rem-conversion | rem=px/16 for every row
+PASS usage-nonempty | empty=0
+PASS usage-distinct | distinct=8
+PASS avoid-nonempty | empty=0
+PASS token-names | tokens=['space-4', 'space-8', 'space-12', 'space-16', 'space-24', 'space-32', 'space-48', 'space-64']
+PASS no-illegal-token | illegal=[]
+# AC4
+PASS print-count | print=5
+PASS bleed-a4-portrait | bleed=3
+PASS safe-a4-portrait | safe=5
+PASS margins-a4-portrait | margins={'top': 15, 'right': 12, 'bottom': 15, 'left': 12}
+PASS bleed-positive-a4-portrait | bleed=3 mm
+PASS safe-positive-a4-portrait | safe=5 mm
+PASS bleed-vs-trim-a4-portrait | bleed=3 trim=210x297
+PASS bleed-a4-landscape | bleed=3
+PASS safe-a4-landscape | safe=5
+PASS margins-a4-landscape | margins={'top': 12, 'right': 15, 'bottom': 12, 'left': 15}
+PASS bleed-positive-a4-landscape | bleed=3 mm
+PASS safe-positive-a4-landscape | safe=5 mm
+PASS bleed-vs-trim-a4-landscape | bleed=3 trim=297x210
+PASS bleed-card-90x54 | bleed=2
+PASS safe-card-90x54 | safe=4
+PASS margins-card-90x54 | margins={'top': 4, 'right': 4, 'bottom': 4, 'left': 4}
+PASS bleed-positive-card-90x54 | bleed=2 mm
+PASS safe-positive-card-90x54 | safe=4 mm
+PASS bleed-vs-trim-card-90x54 | bleed=2 trim=90x54
+PASS bleed-a3-poster | bleed=3
+PASS safe-a3-poster | safe=10
+PASS margins-a3-poster | margins={'top': 20, 'right': 20, 'bottom': 20, 'left': 20}
+PASS bleed-positive-a3-poster | bleed=3 mm
+PASS safe-positive-a3-poster | safe=10 mm
+PASS bleed-vs-trim-a3-poster | bleed=3 trim=297x420
+PASS bleed-rollup-800x2000 | bleed=10
+PASS safe-rollup-800x2000 | safe=50
+PASS margins-rollup-800x2000 | margins={'top': 60, 'right': 40, 'bottom': 40, 'left': 40}
+PASS bleed-positive-rollup-800x2000 | bleed=10 mm
+PASS safe-positive-rollup-800x2000 | safe=50 mm
+PASS bleed-vs-trim-rollup-800x2000 | bleed=10 trim=800x2000
+PASS pdf-exists | bytes=9077
+PASS pdf-marks-a4-portrait | P-A4-Portrait-210x297mm: bleed 3 mm, safe 5 mm, content 186 x 267 mm
+PASS pdf-marks-a4-landscape | P-A4-Landscape-297x210mm: bleed 3 mm, safe 5 mm, content 267 x 186 mm
+PASS pdf-marks-card-90x54 | P-Card-90x54mm: bleed 2 mm, safe 4 mm, content 82 x 46 mm
+PASS pdf-marks-a3-poster | P-A3-Poster-297x420mm: bleed 3 mm, safe 10 mm, content 257 x 380 mm
+PASS pdf-marks-rollup-800x2000 | P-Rollup-800x2000mm: bleed 10 mm, safe 50 mm, content 720 x 1900 mm
+PASS card-bleed-2 | bleed=2 mm
+PASS card-safe-4 | safe=4 mm
+PASS rollup-800x2000 | trim=800x2000 mm
+PASS rollup-mm-in-pdf | 800 x 2000 present
+PASS units-mm | mm-mentions=19

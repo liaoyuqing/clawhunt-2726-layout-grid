@@ -1,0 +1,42 @@
+PASS print-count | print=5
+PASS bleed-a4-portrait | bleed=3
+PASS safe-a4-portrait | safe=5
+PASS margins-a4-portrait | margins={'top': 15, 'right': 12, 'bottom': 15, 'left': 12}
+PASS bleed-positive-a4-portrait | bleed=3 mm
+PASS safe-positive-a4-portrait | safe=5 mm
+PASS bleed-vs-trim-a4-portrait | bleed=3 trim=210x297
+PASS bleed-a4-landscape | bleed=3
+PASS safe-a4-landscape | safe=5
+PASS margins-a4-landscape | margins={'top': 12, 'right': 15, 'bottom': 12, 'left': 15}
+PASS bleed-positive-a4-landscape | bleed=3 mm
+PASS safe-positive-a4-landscape | safe=5 mm
+PASS bleed-vs-trim-a4-landscape | bleed=3 trim=297x210
+PASS bleed-card-90x54 | bleed=2
+PASS safe-card-90x54 | safe=4
+PASS margins-card-90x54 | margins={'top': 4, 'right': 4, 'bottom': 4, 'left': 4}
+PASS bleed-positive-card-90x54 | bleed=2 mm
+PASS safe-positive-card-90x54 | safe=4 mm
+PASS bleed-vs-trim-card-90x54 | bleed=2 trim=90x54
+PASS bleed-a3-poster | bleed=3
+PASS safe-a3-poster | safe=10
+PASS margins-a3-poster | margins={'top': 20, 'right': 20, 'bottom': 20, 'left': 20}
+PASS bleed-positive-a3-poster | bleed=3 mm
+PASS safe-positive-a3-poster | safe=10 mm
+PASS bleed-vs-trim-a3-poster | bleed=3 trim=297x420
+PASS bleed-rollup-800x2000 | bleed=10
+PASS safe-rollup-800x2000 | safe=50
+PASS margins-rollup-800x2000 | margins={'top': 60, 'right': 40, 'bottom': 40, 'left': 40}
+PASS bleed-positive-rollup-800x2000 | bleed=10 mm
+PASS safe-positive-rollup-800x2000 | safe=50 mm
+PASS bleed-vs-trim-rollup-800x2000 | bleed=10 trim=800x2000
+PASS pdf-exists | bytes=9077
+PASS pdf-marks-a4-portrait | P-A4-Portrait-210x297mm: bleed 3 mm, safe 5 mm, content 186 x 267 mm
+PASS pdf-marks-a4-landscape | P-A4-Landscape-297x210mm: bleed 3 mm, safe 5 mm, content 267 x 186 mm
+PASS pdf-marks-card-90x54 | P-Card-90x54mm: bleed 2 mm, safe 4 mm, content 82 x 46 mm
+PASS pdf-marks-a3-poster | P-A3-Poster-297x420mm: bleed 3 mm, safe 10 mm, content 257 x 380 mm
+PASS pdf-marks-rollup-800x2000 | P-Rollup-800x2000mm: bleed 10 mm, safe 50 mm, content 720 x 1900 mm
+PASS card-bleed-2 | bleed=2 mm
+PASS card-safe-4 | safe=4 mm
+PASS rollup-800x2000 | trim=800x2000 mm
+PASS rollup-mm-in-pdf | 800 x 2000 present
+PASS units-mm | mm-mentions=19

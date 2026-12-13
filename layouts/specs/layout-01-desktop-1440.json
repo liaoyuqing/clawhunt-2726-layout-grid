@@ -1,0 +1,139 @@
+{
+  "id": "layout-01-desktop-1440",
+  "style": "desktop-1440",
+  "style_name": "D-Desktop-1440px-12col",
+  "unit": "px",
+  "canvas": {
+    "width": 1440.0,
+    "height": 960.0
+  },
+  "content": {
+    "x": 32.0,
+    "y": 32.0,
+    "width": 1376.0,
+    "height": 896.0
+  },
+  "blocks": [
+    {
+      "role": "logo",
+      "col": 1,
+      "span": 3,
+      "row": 0,
+      "rows": 6,
+      "x": 32.0,
+      "y": 32.0,
+      "width": 326.0,
+      "height": 48.0
+    },
+    {
+      "role": "nav",
+      "col": 7,
+      "span": 6,
+      "row": 0,
+      "rows": 6,
+      "x": 732.0,
+      "y": 32.0,
+      "width": 676.0,
+      "height": 48.0
+    },
+    {
+      "role": "kicker",
+      "col": 1,
+      "span": 5,
+      "row": 10,
+      "rows": 2,
+      "x": 32.0,
+      "y": 112.0,
+      "width": 559.333,
+      "height": 16.0
+    },
+    {
+      "role": "title",
+      "col": 1,
+      "span": 5,
+      "row": 14,
+      "rows": 14,
+      "x": 32.0,
+      "y": 144.0,
+      "width": 559.333,
+      "height": 112.0
+    },
+    {
+      "role": "body",
+      "col": 1,
+      "span": 5,
+      "row": 32,
+      "rows": 8,
+      "x": 32.0,
+      "y": 288.0,
+      "width": 559.333,
+      "height": 64.0
+    },
+    {
+      "role": "image",
+      "col": 7,
+      "span": 6,
+      "row": 10,
+      "rows": 38,
+      "x": 732.0,
+      "y": 112.0,
+      "width": 676.0,
+      "height": 304.0
+    },
+    {
+      "role": "caption",
+      "col": 7,
+      "span": 6,
+      "row": 50,
+      "rows": 3,
+      "x": 732.0,
+      "y": 432.0,
+      "width": 676.0,
+      "height": 24.0
+    },
+    {
+      "role": "card",
+      "col": 1,
+      "span": 4,
+      "row": 64,
+      "rows": 18,
+      "x": 32.0,
+      "y": 544.0,
+      "width": 442.667,
+      "height": 144.0
+    },
+    {
+      "role": "card",
+      "col": 5,
+      "span": 4,
+      "row": 64,
+      "rows": 18,
+      "x": 498.667,
+      "y": 544.0,
+      "width": 442.667,
+      "height": 144.0
+    },
+    {
+      "role": "card",
+      "col": 9,
+      "span": 4,
+      "row": 64,
+      "rows": 18,
+      "x": 965.333,
+      "y": 544.0,
+      "width": 442.667,
+      "height": 144.0
+    },
+    {
+      "role": "footer",
+      "col": 1,
+      "span": 12,
+      "row": 100,
+      "rows": 4,
+      "x": 32.0,
+      "y": 832.0,
+      "width": 1376.0,
+      "height": 32.0
+    }
+  ]
+}

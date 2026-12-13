@@ -1,0 +1,95 @@
+{
+  "id": "layout-05-a4-landscape",
+  "style": "a4-landscape",
+  "style_name": "P-A4-Landscape-297x210mm",
+  "unit": "mm",
+  "canvas": {
+    "width": 303.0,
+    "height": 216.0
+  },
+  "content": {
+    "x": 18.0,
+    "y": 15.0,
+    "width": 267.0,
+    "height": 186.0
+  },
+  "blocks": [
+    {
+      "role": "logo",
+      "col": 1,
+      "span": 2,
+      "row": 0,
+      "rows": 4,
+      "x": 18.0,
+      "y": 15.0,
+      "width": 63.0,
+      "height": 12.0
+    },
+    {
+      "role": "kicker",
+      "col": 1,
+      "span": 4,
+      "row": 8,
+      "rows": 2,
+      "x": 18.0,
+      "y": 39.0,
+      "width": 131.0,
+      "height": 6.0
+    },
+    {
+      "role": "title",
+      "col": 1,
+      "span": 4,
+      "row": 12,
+      "rows": 10,
+      "x": 18.0,
+      "y": 51.0,
+      "width": 131.0,
+      "height": 30.0
+    },
+    {
+      "role": "body",
+      "col": 1,
+      "span": 4,
+      "row": 26,
+      "rows": 5,
+      "x": 18.0,
+      "y": 93.0,
+      "width": 131.0,
+      "height": 15.0
+    },
+    {
+      "role": "image",
+      "col": 5,
+      "span": 4,
+      "row": 8,
+      "rows": 24,
+      "x": 154.0,
+      "y": 39.0,
+      "width": 131.0,
+      "height": 72.0
+    },
+    {
+      "role": "caption",
+      "col": 5,
+      "span": 4,
+      "row": 34,
+      "rows": 2,
+      "x": 154.0,
+      "y": 117.0,
+      "width": 131.0,
+      "height": 6.0
+    },
+    {
+      "role": "footer",
+      "col": 1,
+      "span": 8,
+      "row": 54,
+      "rows": 3,
+      "x": 18.0,
+      "y": 177.0,
+      "width": 267.0,
+      "height": 9.0
+    }
+  ]
+}

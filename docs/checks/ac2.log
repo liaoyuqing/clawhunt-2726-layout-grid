@@ -1,0 +1,58 @@
+PASS sample-count | samples=8
+PASS one-per-style | mapped=8
+PASS four-roles-layout-01-desktop-1440 | roles=body,caption,card,footer,image,kicker,logo,nav,title
+PASS svg-layout-01-desktop-1440 | path=layouts/layout-01-desktop-1440.svg
+PASS size-layout-01-desktop-1440 | expected-width=1440
+PASS columns-layout-01-desktop-1440 | columns-in-svg=12 expected=12
+PASS baseline-layout-01-desktop-1440 | baseline-lines=113 expected=113
+PASS no-overlap-layout-01-desktop-1440 | overlaps=0
+PASS spec-layout-01-desktop-1440 | path=layouts/specs/layout-01-desktop-1440.json
+PASS four-roles-layout-02-tablet-768 | roles=body,caption,card,footer,image,kicker,logo,title
+PASS svg-layout-02-tablet-768 | path=layouts/layout-02-tablet-768.svg
+PASS size-layout-02-tablet-768 | expected-width=768
+PASS columns-layout-02-tablet-768 | columns-in-svg=8 expected=8
+PASS baseline-layout-02-tablet-768 | baseline-lines=123 expected=123
+PASS no-overlap-layout-02-tablet-768 | overlaps=0
+PASS spec-layout-02-tablet-768 | path=layouts/specs/layout-02-tablet-768.json
+PASS four-roles-layout-03-mobile-375 | roles=body,caption,card,footer,image,kicker,logo,title
+PASS svg-layout-03-mobile-375 | path=layouts/layout-03-mobile-375.svg
+PASS size-layout-03-mobile-375 | expected-width=375
+PASS columns-layout-03-mobile-375 | columns-in-svg=4 expected=4
+PASS baseline-layout-03-mobile-375 | baseline-lines=97 expected=97
+PASS no-overlap-layout-03-mobile-375 | overlaps=0
+PASS spec-layout-03-mobile-375 | path=layouts/specs/layout-03-mobile-375.json
+PASS four-roles-layout-04-a4-portrait | roles=body,caption,footer,image,kicker,logo,title
+PASS svg-layout-04-a4-portrait | path=layouts/layout-04-a4-portrait.svg
+PASS size-layout-04-a4-portrait | expected-width=216mm
+PASS columns-layout-04-a4-portrait | columns-in-svg=6 expected=6
+PASS baseline-layout-04-a4-portrait | baseline-lines=90 expected=90
+PASS no-overlap-layout-04-a4-portrait | overlaps=0
+PASS spec-layout-04-a4-portrait | path=layouts/specs/layout-04-a4-portrait.json
+PASS four-roles-layout-05-a4-landscape | roles=body,caption,footer,image,kicker,logo,title
+PASS svg-layout-05-a4-landscape | path=layouts/layout-05-a4-landscape.svg
+PASS size-layout-05-a4-landscape | expected-width=303mm
+PASS columns-layout-05-a4-landscape | columns-in-svg=8 expected=8
+PASS baseline-layout-05-a4-landscape | baseline-lines=63 expected=63
+PASS no-overlap-layout-05-a4-landscape | overlaps=0
+PASS spec-layout-05-a4-landscape | path=layouts/specs/layout-05-a4-landscape.json
+PASS four-roles-layout-06-card-90x54 | roles=body,caption,image,logo,title
+PASS svg-layout-06-card-90x54 | path=layouts/layout-06-card-90x54.svg
+PASS size-layout-06-card-90x54 | expected-width=94mm
+PASS columns-layout-06-card-90x54 | columns-in-svg=4 expected=4
+PASS baseline-layout-06-card-90x54 | baseline-lines=24 expected=24
+PASS no-overlap-layout-06-card-90x54 | overlaps=0
+PASS spec-layout-06-card-90x54 | path=layouts/specs/layout-06-card-90x54.json
+PASS four-roles-layout-07-a3-poster | roles=body,caption,footer,image,kicker,logo,title
+PASS svg-layout-07-a3-poster | path=layouts/layout-07-a3-poster.svg
+PASS size-layout-07-a3-poster | expected-width=303mm
+PASS columns-layout-07-a3-poster | columns-in-svg=6 expected=6
+PASS baseline-layout-07-a3-poster | baseline-lines=77 expected=77
+PASS no-overlap-layout-07-a3-poster | overlaps=0
+PASS spec-layout-07-a3-poster | path=layouts/specs/layout-07-a3-poster.json
+PASS four-roles-layout-08-rollup-800x2000 | roles=body,caption,footer,image,kicker,logo,title
+PASS svg-layout-08-rollup-800x2000 | path=layouts/layout-08-rollup-800x2000.svg
+PASS size-layout-08-rollup-800x2000 | expected-width=820mm
+PASS columns-layout-08-rollup-800x2000 | columns-in-svg=4 expected=4
+PASS baseline-layout-08-rollup-800x2000 | baseline-lines=191 expected=191
+PASS no-overlap-layout-08-rollup-800x2000 | overlaps=0
+PASS spec-layout-08-rollup-800x2000 | path=layouts/specs/layout-08-rollup-800x2000.json

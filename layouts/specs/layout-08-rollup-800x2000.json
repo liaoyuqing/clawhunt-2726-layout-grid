@@ -1,0 +1,95 @@
+{
+  "id": "layout-08-rollup-800x2000",
+  "style": "rollup-800x2000",
+  "style_name": "P-Rollup-800x2000mm",
+  "unit": "mm",
+  "canvas": {
+    "width": 820.0,
+    "height": 2020.0
+  },
+  "content": {
+    "x": 50.0,
+    "y": 70.0,
+    "width": 720.0,
+    "height": 1900.0
+  },
+  "blocks": [
+    {
+      "role": "logo",
+      "col": 1,
+      "span": 2,
+      "row": 0,
+      "rows": 8,
+      "x": 50.0,
+      "y": 70.0,
+      "width": 350.0,
+      "height": 80.0
+    },
+    {
+      "role": "kicker",
+      "col": 1,
+      "span": 4,
+      "row": 18,
+      "rows": 3,
+      "x": 50.0,
+      "y": 250.0,
+      "width": 720.0,
+      "height": 30.0
+    },
+    {
+      "role": "title",
+      "col": 1,
+      "span": 4,
+      "row": 28,
+      "rows": 20,
+      "x": 50.0,
+      "y": 350.0,
+      "width": 720.0,
+      "height": 200.0
+    },
+    {
+      "role": "body",
+      "col": 1,
+      "span": 4,
+      "row": 56,
+      "rows": 4,
+      "x": 50.0,
+      "y": 630.0,
+      "width": 720.0,
+      "height": 40.0
+    },
+    {
+      "role": "image",
+      "col": 1,
+      "span": 4,
+      "row": 86,
+      "rows": 54,
+      "x": 50.0,
+      "y": 930.0,
+      "width": 720.0,
+      "height": 540.0
+    },
+    {
+      "role": "caption",
+      "col": 1,
+      "span": 4,
+      "row": 144,
+      "rows": 4,
+      "x": 50.0,
+      "y": 1510.0,
+      "width": 720.0,
+      "height": 40.0
+    },
+    {
+      "role": "footer",
+      "col": 1,
+      "span": 4,
+      "row": 176,
+      "rows": 4,
+      "x": 50.0,
+      "y": 1830.0,
+      "width": 720.0,
+      "height": 40.0
+    }
+  ]
+}

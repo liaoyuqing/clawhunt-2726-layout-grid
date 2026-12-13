@@ -1,0 +1,124 @@
+{
+  "schema": "clawhunt.demo-layouts/1",
+  "layouts": [
+    {
+      "id": "layout-01-desktop-1440",
+      "style": "desktop-1440",
+      "title": "Desktop 1440 · 会员网络首页",
+      "blocks": [
+        { "role": "logo", "col": 1, "span": 3, "row": 0, "rows": 6, "text": "NEXUS SPACE" },
+        { "role": "nav", "col": 7, "span": 6, "row": 0, "rows": 6, "text": "会员名录 / 空间日历 / 资源对接" },
+        { "role": "kicker", "col": 1, "span": 5, "row": 10, "rows": 2, "text": "MEMBER NETWORK · 2026" },
+        { "role": "title", "col": 1, "span": 5, "row": 14, "rows": 14, "text": "让每一次会面\n都发生在对的网络里" },
+        { "role": "body", "col": 1, "span": 5, "row": 32, "rows": 8, "text": "连接 100 家会员企业的空间网络，\n把场地、资源与人放进同一张可检索的版图。" },
+        { "role": "image", "col": 7, "span": 6, "row": 10, "rows": 38, "text": "ATRIUM 01" },
+        { "role": "caption", "col": 7, "span": 6, "row": 50, "rows": 3, "text": "图 01 · 中庭会员客厅（虚构场景）" },
+        { "role": "card", "col": 1, "span": 4, "row": 64, "rows": 18, "text": "空间预约\n按小时锁定会议室与客厅" },
+        { "role": "card", "col": 5, "span": 4, "row": 64, "rows": 18, "text": "资源对接\n把需求拆成可跟进的商机" },
+        { "role": "card", "col": 9, "span": 4, "row": 64, "rows": 18, "text": "会员档案\n画像、标签与触达记录" },
+        { "role": "footer", "col": 1, "span": 12, "row": 100, "rows": 4, "text": "示例空间科技 · example.com · 版式网格示范" }
+      ]
+    },
+    {
+      "id": "layout-02-tablet-768",
+      "style": "tablet-768",
+      "title": "Tablet 768 · 会员资料室",
+      "blocks": [
+        { "role": "logo", "col": 1, "span": 3, "row": 0, "rows": 6, "text": "NEXUS SPACE" },
+        { "role": "kicker", "col": 1, "span": 8, "row": 10, "rows": 2, "text": "MEMBER NETWORK" },
+        { "role": "title", "col": 1, "span": 8, "row": 14, "rows": 12, "text": "在同一张网格上\n生长的工作台" },
+        { "role": "body", "col": 1, "span": 4, "row": 28, "rows": 6, "text": "会议纪要、商机与人脉，\n按同一条基线排列。" },
+        { "role": "image", "col": 5, "span": 4, "row": 28, "rows": 26, "text": "LIBRARY 02" },
+        { "role": "caption", "col": 5, "span": 4, "row": 56, "rows": 3, "text": "图 02 · 会员资料室（虚构场景）" },
+        { "role": "card", "col": 1, "span": 4, "row": 64, "rows": 16, "text": "招商看板\n按阶段聚合线索" },
+        { "role": "card", "col": 5, "span": 4, "row": 64, "rows": 16, "text": "商机流转\n每个节点可回看" },
+        { "role": "footer", "col": 1, "span": 8, "row": 104, "rows": 4, "text": "example.com · 版式网格示范" }
+      ]
+    },
+    {
+      "id": "layout-03-mobile-375",
+      "style": "mobile-375",
+      "title": "Mobile 375 · 会员端首页",
+      "blocks": [
+        { "role": "logo", "col": 1, "span": 4, "row": 0, "rows": 5, "text": "NEXUS" },
+        { "role": "kicker", "col": 1, "span": 4, "row": 8, "rows": 2, "text": "MEMBER APP" },
+        { "role": "title", "col": 1, "span": 4, "row": 12, "rows": 12, "text": "把会员空间\n放进手机" },
+        { "role": "body", "col": 1, "span": 4, "row": 28, "rows": 6, "text": "预约、对接、查档案，\n一屏完成。" },
+        { "role": "image", "col": 1, "span": 4, "row": 40, "rows": 22, "text": "MAP 03" },
+        { "role": "caption", "col": 1, "span": 4, "row": 64, "rows": 3, "text": "图 03 · 空间地图（虚构场景）" },
+        { "role": "card", "col": 1, "span": 2, "row": 70, "rows": 14, "text": "预约\n今天 3 场" },
+        { "role": "card", "col": 3, "span": 2, "row": 70, "rows": 14, "text": "对接\n2 条新商机" },
+        { "role": "footer", "col": 1, "span": 4, "row": 90, "rows": 3, "text": "example.com" }
+      ]
+    },
+    {
+      "id": "layout-04-a4-portrait",
+      "style": "a4-portrait",
+      "title": "A4 纵向 · 年度报告封面",
+      "blocks": [
+        { "role": "logo", "col": 1, "span": 2, "row": 0, "rows": 4, "text": "NEXUS" },
+        { "role": "kicker", "col": 1, "span": 6, "row": 8, "rows": 2, "text": "ANNUAL REPORT" },
+        { "role": "title", "col": 1, "span": 6, "row": 12, "rows": 10, "text": "会员空间\n年度报告" },
+        { "role": "body", "col": 1, "span": 3, "row": 26, "rows": 7, "text": "2026 年，会员网络从 100 家空间\n扩展到 128 家，资源对接次数\n同比增长 42%。" },
+        { "role": "image", "col": 4, "span": 3, "row": 24, "rows": 28, "text": "REPORT 04" },
+        { "role": "caption", "col": 4, "span": 3, "row": 54, "rows": 2, "text": "图 04 · 年度数据（虚构）" },
+        { "role": "body", "col": 1, "span": 6, "row": 60, "rows": 4, "text": "报告口径：以会员企业提交的有效对接记录为准，数据为虚构演示。" },
+        { "role": "footer", "col": 1, "span": 6, "row": 82, "rows": 3, "text": "示例空间科技 · 2026" }
+      ]
+    },
+    {
+      "id": "layout-05-a4-landscape",
+      "style": "a4-landscape",
+      "title": "A4 横向 · 对接工作台",
+      "blocks": [
+        { "role": "logo", "col": 1, "span": 2, "row": 0, "rows": 4, "text": "NEXUS" },
+        { "role": "kicker", "col": 1, "span": 4, "row": 8, "rows": 2, "text": "RESOURCE DESK" },
+        { "role": "title", "col": 1, "span": 4, "row": 12, "rows": 10, "text": "资源对接\n工作台" },
+        { "role": "body", "col": 1, "span": 4, "row": 26, "rows": 5, "text": "把会员需求拆成可跟进的商机，\n按行业与区域分派。" },
+        { "role": "image", "col": 5, "span": 4, "row": 8, "rows": 24, "text": "DESK 05" },
+        { "role": "caption", "col": 5, "span": 4, "row": 34, "rows": 2, "text": "图 05 · 对接工作台（虚构）" },
+        { "role": "footer", "col": 1, "span": 8, "row": 54, "rows": 3, "text": "example.com · 版式网格示范" }
+      ]
+    },
+    {
+      "id": "layout-06-card-90x54",
+      "style": "card-90x54",
+      "title": "名片 90×54 · 顾问名片",
+      "blocks": [
+        { "role": "logo", "col": 1, "span": 2, "row": 0, "rows": 3, "text": "NEXUS" },
+        { "role": "title", "col": 1, "span": 4, "row": 5, "rows": 5, "text": "林一" },
+        { "role": "body", "col": 1, "span": 2, "row": 11, "rows": 4, "text": "产业资源顾问" },
+        { "role": "caption", "col": 1, "span": 2, "row": 16, "rows": 3, "text": "lin.yi@example.com" },
+        { "role": "image", "col": 3, "span": 2, "row": 14, "rows": 6, "text": "QR" }
+      ]
+    },
+    {
+      "id": "layout-07-a3-poster",
+      "style": "a3-poster",
+      "title": "A3 海报 · 城市会员开放日",
+      "blocks": [
+        { "role": "logo", "col": 1, "span": 2, "row": 0, "rows": 5, "text": "NEXUS" },
+        { "role": "kicker", "col": 1, "span": 6, "row": 10, "rows": 2, "text": "OPEN DAY 2026" },
+        { "role": "title", "col": 1, "span": 6, "row": 14, "rows": 14, "text": "城市会员\n开放日" },
+        { "role": "body", "col": 1, "span": 4, "row": 32, "rows": 4, "text": "9 月 20 日 · 中庭会员客厅\n面向 100 家会员企业开放" },
+        { "role": "image", "col": 1, "span": 6, "row": 46, "rows": 20, "text": "OPEN DAY 06" },
+        { "role": "caption", "col": 1, "span": 6, "row": 66, "rows": 2, "text": "图 06 · 开放日主视觉（虚构）" },
+        { "role": "footer", "col": 1, "span": 6, "row": 70, "rows": 3, "text": "example.com · 版式网格示范" }
+      ]
+    },
+    {
+      "id": "layout-08-rollup-800x2000",
+      "style": "rollup-800x2000",
+      "title": "易拉宝 800×2000 · 会员招募",
+      "blocks": [
+        { "role": "logo", "col": 1, "span": 2, "row": 0, "rows": 8, "text": "NEXUS" },
+        { "role": "kicker", "col": 1, "span": 4, "row": 18, "rows": 3, "text": "MEMBER NETWORK" },
+        { "role": "title", "col": 1, "span": 4, "row": 28, "rows": 20, "text": "加入\n会员网络" },
+        { "role": "body", "col": 1, "span": 4, "row": 56, "rows": 4, "text": "共享空间、资源与商机，\n把生意放进同一张网络。" },
+        { "role": "image", "col": 1, "span": 4, "row": 86, "rows": 54, "text": "HALL 08" },
+        { "role": "caption", "col": 1, "span": 4, "row": 144, "rows": 4, "text": "图 08 · 会员大厅（虚构）" },
+        { "role": "footer", "col": 1, "span": 4, "row": 176, "rows": 4, "text": "example.com · 示例空间科技" }
+      ]
+    }
+  ]
+}

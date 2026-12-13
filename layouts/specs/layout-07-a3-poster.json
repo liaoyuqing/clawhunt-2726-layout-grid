@@ -1,0 +1,95 @@
+{
+  "id": "layout-07-a3-poster",
+  "style": "a3-poster",
+  "style_name": "P-A3-Poster-297x420mm",
+  "unit": "mm",
+  "canvas": {
+    "width": 303.0,
+    "height": 426.0
+  },
+  "content": {
+    "x": 23.0,
+    "y": 23.0,
+    "width": 257.0,
+    "height": 380.0
+  },
+  "blocks": [
+    {
+      "role": "logo",
+      "col": 1,
+      "span": 2,
+      "row": 0,
+      "rows": 5,
+      "x": 23.0,
+      "y": 23.0,
+      "width": 81.667,
+      "height": 25.0
+    },
+    {
+      "role": "kicker",
+      "col": 1,
+      "span": 6,
+      "row": 10,
+      "rows": 2,
+      "x": 23.0,
+      "y": 73.0,
+      "width": 257.0,
+      "height": 10.0
+    },
+    {
+      "role": "title",
+      "col": 1,
+      "span": 6,
+      "row": 14,
+      "rows": 14,
+      "x": 23.0,
+      "y": 93.0,
+      "width": 257.0,
+      "height": 70.0
+    },
+    {
+      "role": "body",
+      "col": 1,
+      "span": 4,
+      "row": 32,
+      "rows": 4,
+      "x": 23.0,
+      "y": 183.0,
+      "width": 169.333,
+      "height": 20.0
+    },
+    {
+      "role": "image",
+      "col": 1,
+      "span": 6,
+      "row": 46,
+      "rows": 20,
+      "x": 23.0,
+      "y": 253.0,
+      "width": 257.0,
+      "height": 100.0
+    },
+    {
+      "role": "caption",
+      "col": 1,
+      "span": 6,
+      "row": 66,
+      "rows": 2,
+      "x": 23.0,
+      "y": 353.0,
+      "width": 257.0,
+      "height": 10.0
+    },
+    {
+      "role": "footer",
+      "col": 1,
+      "span": 6,
+      "row": 70,
+      "rows": 3,
+      "x": 23.0,
+      "y": 373.0,
+      "width": 257.0,
+      "height": 15.0
+    }
+  ]
+}

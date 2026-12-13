@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-label="D-Desktop-1440px-12col">
+<title>D-Desktop-1440px-12col</title>
+<desc>D-Desktop-1440px-12col layout grid demo, unit px, 12 columns, gutter 24, baseline 8</desc>
+<defs>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#bfb4a0" stroke-width="0.7"/></pattern>
+</defs>
+<rect x="0" y="0" width="1440" height="960" fill="#ffffff"/>
+<rect x="32" y="32" width="92.667" height="896" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="148.667" y="32" width="92.667" height="896" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="265.333" y="32" width="92.667" height="896" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="382" y="32" width="92.667" height="896" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="498.667" y="32" width="92.667" height="896" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="615.333" y="32" width="92.667" height="896" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="732" y="32" width="92.667" height="896" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="848.667" y="32" width="92.667" height="896" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="965.333" y="32" width="92.667" height="896" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="1082" y="32" width="92.667" height="896" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="1198.667" y="32" width="92.667" height="896" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<rect x="1315.333" y="32" width="92.667" height="896" fill="#2f6f5e" opacity="0.055" data-kind="column"/>
+<line x1="32" y1="32" x2="1408" y2="32" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="40" x2="1408" y2="40" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="48" x2="1408" y2="48" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="56" x2="1408" y2="56" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="64" x2="1408" y2="64" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="72" x2="1408" y2="72" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="80" x2="1408" y2="80" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="88" x2="1408" y2="88" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="96" x2="1408" y2="96" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="104" x2="1408" y2="104" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="112" x2="1408" y2="112" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="120" x2="1408" y2="120" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="128" x2="1408" y2="128" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="136" x2="1408" y2="136" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="144" x2="1408" y2="144" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="152" x2="1408" y2="152" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="160" x2="1408" y2="160" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="168" x2="1408" y2="168" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="176" x2="1408" y2="176" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="184" x2="1408" y2="184" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="192" x2="1408" y2="192" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="200" x2="1408" y2="200" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="208" x2="1408" y2="208" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="216" x2="1408" y2="216" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="224" x2="1408" y2="224" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="232" x2="1408" y2="232" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="240" x2="1408" y2="240" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="248" x2="1408" y2="248" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="256" x2="1408" y2="256" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="264" x2="1408" y2="264" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="272" x2="1408" y2="272" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="280" x2="1408" y2="280" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="288" x2="1408" y2="288" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="296" x2="1408" y2="296" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="304" x2="1408" y2="304" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="312" x2="1408" y2="312" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="320" x2="1408" y2="320" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="328" x2="1408" y2="328" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="336" x2="1408" y2="336" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="344" x2="1408" y2="344" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="352" x2="1408" y2="352" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="360" x2="1408" y2="360" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="368" x2="1408" y2="368" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="376" x2="1408" y2="376" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="384" x2="1408" y2="384" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="392" x2="1408" y2="392" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="400" x2="1408" y2="400" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="408" x2="1408" y2="408" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="416" x2="1408" y2="416" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="424" x2="1408" y2="424" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="432" x2="1408" y2="432" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="440" x2="1408" y2="440" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="448" x2="1408" y2="448" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="456" x2="1408" y2="456" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="464" x2="1408" y2="464" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="472" x2="1408" y2="472" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="480" x2="1408" y2="480" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="488" x2="1408" y2="488" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="496" x2="1408" y2="496" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="504" x2="1408" y2="504" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="512" x2="1408" y2="512" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="520" x2="1408" y2="520" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="528" x2="1408" y2="528" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="536" x2="1408" y2="536" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="544" x2="1408" y2="544" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="552" x2="1408" y2="552" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="560" x2="1408" y2="560" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="568" x2="1408" y2="568" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="576" x2="1408" y2="576" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="584" x2="1408" y2="584" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="592" x2="1408" y2="592" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="600" x2="1408" y2="600" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="608" x2="1408" y2="608" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="616" x2="1408" y2="616" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="624" x2="1408" y2="624" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="632" x2="1408" y2="632" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="640" x2="1408" y2="640" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="648" x2="1408" y2="648" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="656" x2="1408" y2="656" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="664" x2="1408" y2="664" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="672" x2="1408" y2="672" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="680" x2="1408" y2="680" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="688" x2="1408" y2="688" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="696" x2="1408" y2="696" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="704" x2="1408" y2="704" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="712" x2="1408" y2="712" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="720" x2="1408" y2="720" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="728" x2="1408" y2="728" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="736" x2="1408" y2="736" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="744" x2="1408" y2="744" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="752" x2="1408" y2="752" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="760" x2="1408" y2="760" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="768" x2="1408" y2="768" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="776" x2="1408" y2="776" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="784" x2="1408" y2="784" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="792" x2="1408" y2="792" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="800" x2="1408" y2="800" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="808" x2="1408" y2="808" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="816" x2="1408" y2="816" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="824" x2="1408" y2="824" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="832" x2="1408" y2="832" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="840" x2="1408" y2="840" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="848" x2="1408" y2="848" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="856" x2="1408" y2="856" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="864" x2="1408" y2="864" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="872" x2="1408" y2="872" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="880" x2="1408" y2="880" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="888" x2="1408" y2="888" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="896" x2="1408" y2="896" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="904" x2="1408" y2="904" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="912" x2="1408" y2="912" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="920" x2="1408" y2="920" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<line x1="32" y1="928" x2="1408" y2="928" stroke="#2f6f5e" stroke-width="0.45" opacity="0.12" data-kind="baseline"/>
+<rect x="32" y="32" width="1376" height="896" fill="none" stroke="#2f6f5e" stroke-width="0.8" opacity="0.55" data-role="content-frame"/>
+<g data-role="logo" data-col="1" data-span="3" data-row="0" data-rows="6" data-x="32" data-y="32" data-w="326" data-h="48">
+<rect x="32" y="45.5" width="21" height="21" rx="3.36" fill="#2f6f5e" data-role="logo-mark"/>
+<text x="64" y="62.8" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#1c1c1a" font-weight="700" text-anchor="start" data-role="logo" letter-spacing="1.2">NEXUS SPACE</text>
+</g>
+<g data-role="nav" data-col="7" data-span="6" data-row="0" data-rows="6" data-x="732" data-y="32" data-w="676" data-h="48">
+<text x="1408" y="66.56" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#6b6355" font-weight="400" text-anchor="end" data-role="nav">会员名录 / 空间日历 / 资源对接</text>
+</g>
+<g data-role="kicker" data-col="1" data-span="5" data-row="10" data-rows="2" data-x="32" data-y="112" data-w="559.333" data-h="16">
+<text x="32" y="123.52" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.92" fill="#2f6f5e" font-weight="600" text-anchor="start" data-role="kicker" letter-spacing="1.19">MEMBER NETWORK · 2026</text>
+</g>
+<g data-role="title" data-col="1" data-span="5" data-row="14" data-rows="14" data-x="32" data-y="144" data-w="559.333" data-h="112">
+<text x="32" y="187.68" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="43.68" fill="#1c1c1a" font-weight="700" text-anchor="start" data-role="title">让每一次会面</text>
+<text x="32" y="243.68" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="43.68" fill="#1c1c1a" font-weight="700" text-anchor="start" data-role="title">都发生在对的网络里</text>
+</g>
+<g data-role="body" data-col="1" data-span="5" data-row="32" data-rows="8" data-x="32" data-y="288" data-w="559.333" data-h="64">
+<text x="32" y="311.04" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#6b6355" font-weight="400" text-anchor="start" data-role="body">连接 100 家会员企业的空间网络，</text>
+<text x="32" y="343.04" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#6b6355" font-weight="400" text-anchor="start" data-role="body">把场地、资源与人放进同一张可检索的版图。</text>
+</g>
+<g data-role="image" data-col="7" data-span="6" data-row="10" data-rows="38" data-x="732" data-y="112" data-w="676" data-h="304">
+<rect x="732" y="112" width="676" height="304" fill="#eae3d5" stroke="#b9ae9a" stroke-width="0.8" data-role="image"/>
+<rect x="732" y="112" width="676" height="304" fill="#eae3d5" stroke="#b9ae9a" stroke-width="0.8" data-role="image"/>
+<text x="1070" y="269.44" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#5f5749" font-weight="600" text-anchor="middle" data-role="image-label" letter-spacing="1.28">ATRIUM 01</text>
+<path d="M 732 124.16 L 732 112 L 744.16 112" fill="none" stroke="#2f6f5e" stroke-width="1.2" opacity="0.8"/>
+<path d="M 1395.84 124.16 L 1395.84 112 L 1408 112" fill="none" stroke="#2f6f5e" stroke-width="1.2" opacity="0.8"/>
+<path d="M 732 416 L 732 403.84 L 744.16 403.84" fill="none" stroke="#2f6f5e" stroke-width="1.2" opacity="0.8"/>
+<path d="M 1395.84 416 L 1395.84 403.84 L 1408 403.84" fill="none" stroke="#2f6f5e" stroke-width="1.2" opacity="0.8"/>
+</g>
+<g data-role="caption" data-col="7" data-span="6" data-row="50" data-rows="3" data-x="732" data-y="432" data-w="676" data-h="24">
+<text x="732" y="449.28" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#6b6355" font-weight="400" text-anchor="start" data-role="caption">图 01 · 中庭会员客厅（虚构场景）</text>
+</g>
+<g data-role="card" data-col="1" data-span="4" data-row="64" data-rows="18" data-x="32" data-y="544" data-w="442.667" data-h="144">
+<rect x="32" y="544" width="442.667" height="144" rx="5.76" fill="#ffffff" stroke="#d8d0c2" stroke-width="0.8" data-role="card"/>
+<rect x="32" y="544" width="6.64" height="144" fill="#b08968" data-role="card-bar"/>
+<text x="56.192" y="608.339" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#1c1c1a" font-weight="700" text-anchor="start" data-role="card">空间预约</text>
+<text x="56.192" y="663.059" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#6b6355" font-weight="400" text-anchor="start" data-role="card">按小时锁定会议室与客厅</text>
+</g>
+<g data-role="card" data-col="5" data-span="4" data-row="64" data-rows="18" data-x="498.667" data-y="544" data-w="442.667" data-h="144">
+<rect x="498.667" y="544" width="442.667" height="144" rx="5.76" fill="#ffffff" stroke="#d8d0c2" stroke-width="0.8" data-role="card"/>
+<rect x="498.667" y="544" width="6.64" height="144" fill="#b08968" data-role="card-bar"/>
+<text x="522.859" y="608.339" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#1c1c1a" font-weight="700" text-anchor="start" data-role="card">资源对接</text>
+<text x="522.859" y="663.059" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#6b6355" font-weight="400" text-anchor="start" data-role="card">把需求拆成可跟进的商机</text>
+</g>
+<g data-role="card" data-col="9" data-span="4" data-row="64" data-rows="18" data-x="965.333" data-y="544" data-w="442.667" data-h="144">
+<rect x="965.333" y="544" width="442.667" height="144" rx="5.76" fill="#ffffff" stroke="#d8d0c2" stroke-width="0.8" data-role="card"/>
+<rect x="965.333" y="544" width="6.64" height="144" fill="#b08968" data-role="card-bar"/>
+<text x="989.525" y="608.339" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#1c1c1a" font-weight="700" text-anchor="start" data-role="card">会员档案</text>
+<text x="989.525" y="663.059" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#6b6355" font-weight="400" text-anchor="start" data-role="card">画像、标签与触达记录</text>
+</g>
+<g data-role="footer" data-col="1" data-span="12" data-row="100" data-rows="4" data-x="32" data-y="832" data-w="1376" data-h="32">
+<line x1="32" y1="832" x2="1408" y2="832" stroke="#6b6355" stroke-width="0.6" opacity="0.5"/>
+<text x="32" y="855.04" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#6b6355" font-weight="400" text-anchor="start" data-role="footer">示例空间科技 · example.com · 版式网格示范</text>
+</g>
+<text x="32" y="16.64" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="10.24" fill="#2f6f5e" font-weight="600" text-anchor="start" data-role="annotation" letter-spacing="0.41">D-Desktop-1440px-12col · 12 栏 · 栏距 24 px · 边距 32 px</text>
+<text x="1408" y="16.64" font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="10.24" fill="#6b6355" font-weight="400" text-anchor="end" data-role="annotation">版心 1376 × 896 px</text>
+</svg>

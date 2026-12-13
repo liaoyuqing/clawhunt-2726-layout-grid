@@ -1,0 +1,9 @@
+PASS row-count | rows=8
+PASS values | values=[4, 8, 12, 16, 24, 32, 48, 64]
+PASS multiples-of-4 | non_multiples=[]
+PASS rem-conversion | rem=px/16 for every row
+PASS usage-nonempty | empty=0
+PASS usage-distinct | distinct=8
+PASS avoid-nonempty | empty=0
+PASS token-names | tokens=['space-4', 'space-8', 'space-12', 'space-16', 'space-24', 'space-32', 'space-48', 'space-64']
+PASS no-illegal-token | illegal=[]

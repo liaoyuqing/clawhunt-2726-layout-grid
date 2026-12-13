@@ -1,0 +1,73 @@
+{
+  "id": "layout-06-card-90x54",
+  "style": "card-90x54",
+  "style_name": "P-Card-90x54mm",
+  "unit": "mm",
+  "canvas": {
+    "width": 94.0,
+    "height": 58.0
+  },
+  "content": {
+    "x": 6.0,
+    "y": 6.0,
+    "width": 82.0,
+    "height": 46.0
+  },
+  "blocks": [
+    {
+      "role": "logo",
+      "col": 1,
+      "span": 2,
+      "row": 0,
+      "rows": 3,
+      "x": 6.0,
+      "y": 6.0,
+      "width": 39.5,
+      "height": 6.0
+    },
+    {
+      "role": "title",
+      "col": 1,
+      "span": 4,
+      "row": 5,
+      "rows": 5,
+      "x": 6.0,
+      "y": 16.0,
+      "width": 82.0,
+      "height": 10.0
+    },
+    {
+      "role": "body",
+      "col": 1,
+      "span": 2,
+      "row": 11,
+      "rows": 4,
+      "x": 6.0,
+      "y": 28.0,
+      "width": 39.5,
+      "height": 8.0
+    },
+    {
+      "role": "caption",
+      "col": 1,
+      "span": 2,
+      "row": 16,
+      "rows": 3,
+      "x": 6.0,
+      "y": 38.0,
+      "width": 39.5,
+      "height": 6.0
+    },
+    {
+      "role": "image",
+      "col": 3,
+      "span": 2,
+      "row": 14,
+      "rows": 6,
+      "x": 48.5,
+      "y": 34.0,
+      "width": 39.5,
+      "height": 12.0
+    }
+  ]
+}
