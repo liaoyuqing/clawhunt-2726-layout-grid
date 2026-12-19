@@ -41,7 +41,7 @@ node tools/check_figma_plugin.mjs
 2726 完成：8 个 Layout Grid 样式 · 8 张示范版面 · 3 张规范页 · 页面「08 版式网格」
 ```
 
-   本次 UIA 重跑没有截到 toast 文本，因此记录中 `toast_observed: false`，不把这段代码文案声称为真实截图 OCR；页面、样式列表、PDF 与 `.fig` 才是成功依据。
+   本次 UIA 重跑截图中 RapidOCR 未识别到 toast 文本；记录中 `toast_observed: false`，不把这段代码文案声称为真实运行 toast 结果。页面、样式列表、PDF 与 `.fig` 才是成功依据。
 3. 失败路径 `catch` 会以「2726 插件失败：」开头调用 `figma.notify` 并带原始错误，例如缺少 `createGridStyle`、`getLocalGridStylesAsync` 或 `setGridStyleIdAsync` 的说明。代码含失败处理不代表本次发生失败；不要用 mock 结果替代真实运行。
 4. 成功后当前页切换到「08 版式网格」。原文件只有 Figma 默认空白页，root 保留 Page 1 并新增该页；最终界面与 Pages 面板观察为两个页面。该页顶层恰好 11 个 frame：3 张规范页在 y=0 的顶行，8 张示范在 y=1100 与 y=2400 的两行。
 
@@ -107,16 +107,16 @@ python tools/pdf_probe.py spec/grid-spec.pdf --quiet
 | `figma-demo-print.png` | 一张印刷端示范的网格/毫米标注与样式绑定 |
 | `figma-spec-page.png` | 规范页 01 的中文原生排版近景 |
 
-本次 5 张截图均为修正后重拍、2560 × 1440 RGB PNG。操作者视觉审阅并辅以 OCR 抽样的读数写入 `docs/checks/ac1-figma-run.json` 的 `ocr_observations`；仓库环境没有可用的独立 OCR 引擎，`ocr_method` 明确为操作者/会话的 visual inspection 加 OCR-sampled readings，检查脚本只核验观察条目与产物哈希，不把它冒充自动 OCR。第一轮导出曾出现六个字面 `undefined` 单元格，已修正源码、重建插件并在同一文档重跑；记录中的 `corrections` 保留该事实。
+本次 5 张截图均为修正后重拍、2560 × 1440 RGB PNG。截屏由 Pillow ImageGrab 从真实屏幕取得，文字观察由独立的 RapidOCR（`rapidocr_onnxruntime`）对截图做文字识别，识别文本写入 `docs/checks/ac1-figma-run.json` 的 `ocr_observations`；本会话操作者是 AI agent，没有图像视觉输入，未做人工目视审阅。PDF 数值来自 PyMuPDF 对最终 PDF 的文本提取，不是 OCR 读数。`ocr_method` 明确记录该 RapidOCR 流程；检查脚本要求说明独立 RapidOCR、Pillow ImageGrab 与 PyMuPDF，并拒绝写成人工目视或否定自动 OCR 的旧措辞。第一轮导出曾出现六个字面 `undefined` 单元格，已修正源码、重建插件并在同一文档重跑；记录中的 `corrections` 保留该事实。
 
 `docs/checks/ac1-figma-run.json` 的结构：
 
 - `schema: clawhunt-2726-figma-run/1`、`order: 2726`、`rework: 1`、`target: v2`、`scope: figma_desktop_runtime_evidence`。
-- `run`：Figma Desktop 126.12.8、Windows、`Untitled - Figma` 本地设计文件；操作者驱动 Windows UI Automation CheckBox TogglePattern 重跑插件，并以 Figma File 菜单保存、导出与手工处理截图；注明未使用 Figma MCP 或 mock UI，`share_url` 为空，未捕获真实 toast 文本。
+- `run`：Figma Desktop 126.12.8、Windows、`Untitled - Figma` 本地设计文件；操作者驱动 Windows UI Automation CheckBox TogglePattern 重跑插件，并以 Figma File 菜单保存、导出；截图由 Pillow ImageGrab 从真实屏幕截取、文字由独立 RapidOCR 识别；注明未使用 Figma MCP 或 mock UI，`share_url` 为空，未截到真实 toast 文本。
 - `manifest` 与 `plugin`：入口、字节与 SHA-256；与当前仓库文件一致。
 - `result`：页面名、11 顶层 frame、8 个真实 GridStyle 的名称/端/COLUMNS+ROWS、3 张规范页尺寸、8 张示范的样式归属/绑定/尺寸、PDF 11 页阅读顺序与中文标记。实际字体 family 未直接读取，如实记 `null` 和 `family_directly_read: false`，以最终 PDF 的 1,475 个可提取汉字作间接观察。
 - `evidence`：`.fig`、PDF 与 5 张截图的路径、媒体类型、字节、SHA-256；`.fig` 另记录 ZIP 条目与 `meta.json`，PDF 记录页数与哈希，截图记录宽高与模式。
-- `ocr_observations` 与 `limitations`：视觉观察、边界说明。
+- `ocr_observations` 与 `limitations`：Pillow ImageGrab 截屏、独立 RapidOCR 识别读数、边界说明。
 
 校验：
 
@@ -143,8 +143,8 @@ python -m unittest discover -s tests -v
 
 - **无云分享链接**：取证载体是本地 `.fig` 与真实截图；它可在 Figma Desktop 通过 Open 或导入打开，不声称存在云端可浏览链接。
 - **操作者驱动的桌面执行**：运行与导出发生在 Figma Desktop 126.12.8 Windows；插件用操作者触发的 Windows UI Automation CheckBox TogglePattern 重跑，构图与产出通过 Figma UI 完成，不是 Figma MCP、mock UI 或纯 mock。`tools/check_figma_plugin.mjs` 的 170 项是模型/mock 测试，只用于运行前与逻辑检查。
-- **字体与观察边界**：插件优先尝试 Noto Sans SC，候选包括思源黑体、微软雅黑等；若均加载失败会显式告警并退到 Inter，此时不能作为中文规范页取证。本次没有直接读到真实运行字体 family，截图未暴露该信息，UIA 只用于运行/观察，记录不猜具体 family；最终 PDF 提取 1,475 个汉字是间接证据。若重跑遇到字体加载警告，应安装可用 CJK 字体再运行，不能用 mock 的字体结果替代。
+- **字体与观察边界**：插件优先尝试 Noto Sans SC，候选包括思源黑体、微软雅黑等；若均加载失败会显式告警并退到 Inter，此时不能作为中文规范页取证。本次没有直接读到真实运行字体 family，RapidOCR 识别结果未提供结构化字体元数据，UIA 只用于运行/菜单操作，记录不猜具体 family；最终 PDF 提取 1,475 个汉字是间接证据。若重跑遇到字体加载警告，应安装可用 CJK 字体再运行，不能用 mock 的字体结果替代。
 - **PDF 文本**：若 Figma 导出把某些文本转轮廓或字体映射不可提取，`pdf_probe.py` 的 CJK/名称检查会失败；应优先确认导出文件与字体，再决定是否重建规范页，不能伪造文本。
 - **边界范围**：只验证版式几何、样式、文本与间距体系；不包含印刷色彩管理、纸张、ICC 与实际打样。`styles/layout-grids.json` 与间距 CSV 在本次返修中不修改。
 - **易拉宝**：按 1:1 的 820 × 2020 mm（含出血）画板建立，约 3099 × 7635 px，占内存较大；Figma 画布预览可缩放查看。
-- **不声称自动 OCR 或云链接**：本手册是本地 `.fig` 取证与复跑说明；无 Community/云端分享 URL，无 Figma MCP，无真实 toast 截图，无逐样式设置对话框全量巡检或实体印刷打样。
+- **观察口径与云链接边界**：截图观察来自 Pillow ImageGrab 真实屏幕捕获与独立 RapidOCR 文字识别，不是人工目视或图像视觉理解；无 Community/云端分享 URL、无 Figma MCP、未截到真实 toast 文本，也未逐样式打开设置对话框或做实体印刷打样。

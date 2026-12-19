@@ -7,7 +7,7 @@
   "total": 99,
   "runRecord": {
     "path": "docs/checks/ac1-figma-run.json",
-    "sha256": "B4CAB53723892835D683356A7B171EDD046F46976354EE4D3009C2085026DE73"
+    "sha256": "680E35BB84357B6D45203FDA8F50016F3EB0DFCCC6B6E940158240DDD3B354B1"
   },
   "evidence": [
     {
@@ -104,7 +104,7 @@
     {
       "name": "runtime_is_operator_driven_not_mcp_or_mock",
       "pass": true,
-      "detail": "[\"operator-driven Windows UI Automation (UIA) CheckBox TogglePattern to Run the plugin\",\"operator File menu actions for Save local copy and Export frames to PDF; manual screenshot handling\"]"
+      "detail": "[\"operator-driven Windows UI Automation (UIA) CheckBox TogglePattern to Run the plugin\",\"operator-driven Figma File menu actions for Save local copy and Export frames to PDF\",\"Pillow ImageGrab real-screen captures and independent RapidOCR (rapidocr_onnxruntime) text recognition\"]"
     },
     {
       "name": "runtime_document_named_untitled",
@@ -514,7 +514,7 @@
     {
       "name": "runtime_fonts_cjk_observed",
       "pass": true,
-      "detail": "{\"family\":null,\"family_directly_read\":false,\"cjk\":true,\"basis\":\"PDF text extraction found 1475 CJK characters with readable Chinese spec and demo content. Plugin prefers Noto Sans SC (mock run uses it); the real runtime family was not directly read and no font-failure warning was seen, so no runtime family name is asserted.\",\"pdf_cjk_chars\":1475}"
+      "detail": "{\"family\":null,\"family_directly_read\":false,\"cjk\":true,\"basis\":\"PyMuPDF PDF text extraction found 1475 CJK characters with Chinese spec and demo content. Plugin prefers Noto Sans SC (mock run uses it); the real runtime family was not directly read and RapidOCR observations did not capture a font-failure warning, so no runtime family name is asserted.\",\"pdf_cjk_chars\":1475}"
     },
     {
       "name": "image_header:docs/screenshots/figma-overview.png",
@@ -542,14 +542,14 @@
       "detail": "{\"format\":\"PNG\",\"width\":2560,\"height\":1440,\"bitDepth\":8,\"colorType\":2,\"mode\":\"RGB\"} declared=PNG 2560×1440 RGB"
     },
     {
-      "name": "ocr_method_is_truthful_visual_inspection",
+      "name": "ocr_method_is_truthful_rapidocr_pipeline",
       "pass": true,
-      "detail": "Operator/session visual inspection of the real screenshots plus OCR-sampled screen readings transcribed for this record; no standalone automated OCR engine is claimed. The toast had already disappeared before sampling and was not captured."
+      "detail": "Independent standalone RapidOCR (rapidocr_onnxruntime) text recognition was run on real-screen captures taken with Pillow ImageGrab; the recognized text is recorded in ocr_observations. The AI operator session had no image-vision input and no human operator viewed the screenshots; recognition is machine OCR only. PDF numeric values come from PyMuPDF text extraction. No runtime toast text was captured or recognized."
     },
     {
       "name": "ocr_observations_for_every_screenshot",
       "pass": true,
-      "detail": "5 observations for 5 screenshots"
+      "detail": "5 observations for 5 screenshots; non-OCR visual claims=0"
     },
     {
       "name": "limitations_are_explicit",

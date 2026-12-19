@@ -265,13 +265,18 @@ for (const exp of EXPECTED.filter((e) => e.media === "image/png")) {
   } catch (error) { add("image_header:" + exp.path, false, error.message); }
 }
 
-// Visual review is explicitly separate from automated OCR. Every screenshot needs
-// a recorded observation, but this script only verifies presence, not eyesight.
+// Observations come from independent RapidOCR on real-screen captures, not from a
+// human or AI image-vision review. Require attribution to that pipeline and reject
+// wording that claims eyes-on inspection or denies that automated OCR was used.
 const ocr = Array.isArray(record.ocr_observations) ? record.ocr_observations : [];
 const shotIds = EXPECTED.filter((e) => e.media === "image/png").map((e) => e.id);
-add("ocr_method_is_truthful_visual_inspection", /visual inspection/i.test(String(record.ocr_method || "")) && !/automated OCR succeeded/i.test(String(record.ocr_method || "")), record.ocr_method);
-add("ocr_observations_for_every_screenshot", shotIds.every((id) => ocr.some((o) => o.evidence_id === id && typeof o.observed === "string" && o.observed.length >= 20)), `${ocr.length} observations for ${shotIds.length} screenshots`);
-add("limitations_are_explicit", Array.isArray(record.limitations) && record.limitations.some((x) => /No Figma cloud share link/i.test(x)) && record.limitations.some((x) => /local \.fig copy/i.test(x)) && record.limitations.some((x) => /manual/i.test(x)) && record.limitations.some((x) => /not runtime evidence/i.test(x)), (record.limitations || []).length + " limitation notes");
+const ocrMethod = String(record.ocr_method || "");
+const ocrMethodForbidden = /visual inspection|reviewed visually|OCR-sampled|no standalone (?:automated )?OCR|no (?:standalone )?(?:automated )?OCR engine/i.test(ocrMethod);
+const ocrMethodDeclared = /RapidOCR/i.test(ocrMethod) && /rapidocr_onnxruntime/i.test(ocrMethod) && /independent|standalone/i.test(ocrMethod) && /Pillow ImageGrab/i.test(ocrMethod) && /PyMuPDF/i.test(ocrMethod) && /no image-vision input/i.test(ocrMethod) && /machine OCR only/i.test(ocrMethod);
+add("ocr_method_is_truthful_rapidocr_pipeline", ocrMethodDeclared && !ocrMethodForbidden, ocrMethod);
+const ocrObservationHasOldVisualClaim = (o) => /visual inspection|reviewed visually|人工目视|目视审阅|目视均|视觉审阅|视觉观察|视觉阅读/i.test(String(o.observed || ""));
+add("ocr_observations_for_every_screenshot", shotIds.every((id) => ocr.some((o) => o.evidence_id === id && typeof o.observed === "string" && o.observed.length >= 20 && !ocrObservationHasOldVisualClaim(o))), `${ocr.length} observations for ${shotIds.length} screenshots; non-OCR visual claims=${ocr.filter(ocrObservationHasOldVisualClaim).length}`);
+add("limitations_are_explicit", Array.isArray(record.limitations) && record.limitations.some((x) => /No Figma cloud share link/i.test(x)) && record.limitations.some((x) => /local \.fig copy/i.test(x)) && record.limitations.some((x) => /operator-driven/i.test(x)) && record.limitations.some((x) => /not runtime evidence/i.test(x)), (record.limitations || []).length + " limitation notes");
 
 const passed = checks.filter((c) => c.pass).length;
 const total = checks.length;

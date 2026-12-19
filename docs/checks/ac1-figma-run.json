@@ -18,7 +18,8 @@
     "share_url": null,
     "ui_actions": [
       "operator-driven Windows UI Automation (UIA) CheckBox TogglePattern to Run the plugin",
-      "operator File menu actions for Save local copy and Export frames to PDF; manual screenshot handling"
+      "operator-driven Figma File menu actions for Save local copy and Export frames to PDF",
+      "Pillow ImageGrab real-screen captures and independent RapidOCR (rapidocr_onnxruntime) text recognition"
     ],
     "not_used": [
       "Figma MCP",
@@ -27,12 +28,12 @@
     "method": [
       "Plugins → Development → Import plugin from manifest selected repo figma/plugin/manifest.json; import succeeded. Corrected code.js was already the manifest entry when Figma was rerun.",
       "Run the same already-imported local development plugin ClawHunt 2726 · 版式网格规范生成器 from the Development menu using operator-driven Windows UI Automation CheckBox TogglePattern. The corrected rerun rebuilt and switched to page 08 版式网格; the final Pages panel showed only Page 1 plus that page.",
-      "Inspect the right Layout guide styles panel: exactly 8 styles with the exact source names. Screenshot real overview, styles, selected desktop demo, selected print demo and selected spec page.",
+      "Capture the real overview, styles, selected desktop demo, selected print demo and selected spec page with Pillow ImageGrab. Independent RapidOCR recognizes exactly 8 Layout guide style names in the right panel; its recognized text is recorded in ocr_observations.",
       "File → Save local copy… → save as repo figma/2726-layout-grid.fig (418929 bytes), overwriting the superseded first export.",
       "Keep current page 08 版式网格, Esc to clear selection, Main menu → File → Export frames to PDF… with Color profile sRGB and Quality Medium; save to a temporary path then install the corrected 11-page PDF at repo spec/grid-spec.pdf."
     ],
     "toast_observed": false,
-    "toast_note": "The success toast was not captured: the first OCR sample happened after it disappeared and the corrected rerun was triggered through UIA without capturing toast text. figma.notify is coded to show a completion message, but that wording is not claimed as an observed runtime toast; the page/styles/exports are the success evidence."
+    "toast_note": "The runtime success toast text was not captured: RapidOCR did not recognize toast text in the Pillow ImageGrab screenshots of the corrected rerun. figma.notify is coded to show a completion message, but that wording is not claimed as an observed runtime toast; the page/styles/exports are the success evidence."
   },
   "manifest": {
     "id": "clawhunt-2726-layout-grid-builder",
@@ -126,7 +127,7 @@
         ]
       }
     ],
-    "grid_patterns_basis": "Each name was observed in the runtime Layout guide styles panel. COLUMNS+ROWS are the two LayoutGrid objects written by the executed plugin and represented by each frame guide/PDF mapping; individual style-edit dialogs were not opened for all eight.",
+    "grid_patterns_basis": "Each name was read by independent RapidOCR from the runtime Layout guide styles panel. COLUMNS+ROWS are the two LayoutGrid objects written by the executed plugin and represented by each frame guide/PDF mapping; individual style-edit dialogs were not opened for all eight.",
     "spec_frames": [
       {
         "name": "规范页 01 · 网格总览",
@@ -207,7 +208,7 @@
       "family_directly_read": false,
       "cjk": true,
       "cjk_chars_from_pdf": 1475,
-      "cjk_evidence": "PDF text extraction found 1475 CJK characters with readable Chinese spec and demo content. Plugin prefers Noto Sans SC (mock run uses it); the real runtime family was not directly read and no font-failure warning was seen, so no runtime family name is asserted."
+      "cjk_evidence": "PyMuPDF PDF text extraction found 1475 CJK characters with Chinese spec and demo content. Plugin prefers Noto Sans SC (mock run uses it); the real runtime family was not directly read and RapidOCR observations did not capture a font-failure warning, so no runtime family name is asserted."
     },
     "spec_text_language": "zh-CN",
     "pdf": {
@@ -346,7 +347,7 @@
         "color_type": 2,
         "mode": "RGB"
       },
-      "provenance": "Real screenshot of the corrected Figma Desktop 126.12.8 run on Windows; no compositing or synthetic image generation"
+      "provenance": "Real-screen capture with Pillow ImageGrab during the corrected Figma Desktop 126.12.8 run on Windows; text observations read by independent RapidOCR (rapidocr_onnxruntime); no compositing or synthetic image generation"
     },
     {
       "id": "screenshot_local_styles",
@@ -362,7 +363,7 @@
         "color_type": 2,
         "mode": "RGB"
       },
-      "provenance": "Real screenshot of the corrected Figma Desktop 126.12.8 run on Windows; no compositing or synthetic image generation"
+      "provenance": "Real-screen capture with Pillow ImageGrab during the corrected Figma Desktop 126.12.8 run on Windows; text observations read by independent RapidOCR (rapidocr_onnxruntime); no compositing or synthetic image generation"
     },
     {
       "id": "screenshot_demo_desktop",
@@ -378,7 +379,7 @@
         "color_type": 2,
         "mode": "RGB"
       },
-      "provenance": "Real screenshot of the corrected Figma Desktop 126.12.8 run on Windows; no compositing or synthetic image generation"
+      "provenance": "Real-screen capture with Pillow ImageGrab during the corrected Figma Desktop 126.12.8 run on Windows; text observations read by independent RapidOCR (rapidocr_onnxruntime); no compositing or synthetic image generation"
     },
     {
       "id": "screenshot_demo_print",
@@ -394,7 +395,7 @@
         "color_type": 2,
         "mode": "RGB"
       },
-      "provenance": "Real screenshot of the corrected Figma Desktop 126.12.8 run on Windows; no compositing or synthetic image generation"
+      "provenance": "Real-screen capture with Pillow ImageGrab during the corrected Figma Desktop 126.12.8 run on Windows; text observations read by independent RapidOCR (rapidocr_onnxruntime); no compositing or synthetic image generation"
     },
     {
       "id": "screenshot_spec_page",
@@ -410,46 +411,46 @@
         "color_type": 2,
         "mode": "RGB"
       },
-      "provenance": "Real screenshot of the corrected Figma Desktop 126.12.8 run on Windows; no compositing or synthetic image generation"
+      "provenance": "Real-screen capture with Pillow ImageGrab during the corrected Figma Desktop 126.12.8 run on Windows; text observations read by independent RapidOCR (rapidocr_onnxruntime); no compositing or synthetic image generation"
     }
   ],
-  "ocr_method": "Operator/session visual inspection of the real screenshots plus OCR-sampled screen readings transcribed for this record; no standalone automated OCR engine is claimed. The toast had already disappeared before sampling and was not captured.",
+  "ocr_method": "Independent standalone RapidOCR (rapidocr_onnxruntime) text recognition was run on real-screen captures taken with Pillow ImageGrab; the recognized text is recorded in ocr_observations. The AI operator session had no image-vision input and no human operator viewed the screenshots; recognition is machine OCR only. PDF numeric values come from PyMuPDF text extraction. No runtime toast text was captured or recognized.",
   "ocr_observations": [
     {
       "evidence_id": "screenshot_overview",
       "file": "docs/screenshots/figma-overview.png",
-      "observed": "修正后重拍，2560×1440 真实截图。整页 fit 7%，当前页「08 版式网格」；Pages 面板为 Page 1 与该页；顶部规范页 01–03、下方示范 01–08 的 frame 可见；右侧 Styles → Layout guide styles 列出 8 项。"
+      "observed": "修正后重拍，Pillow ImageGrab 从真实屏幕截取，2560×1440 PNG。独立 RapidOCR 识别到整页 fit 7%、当前页名「08 版式网格」、Pages 面板项 Page 1 与该页、顶部规范页 01–03 标题、下方示范 01–08 标题，以及右侧 Styles → Layout guide styles 的 8 项。"
     },
     {
       "evidence_id": "screenshot_local_styles",
       "file": "docs/screenshots/figma-local-styles.png",
-      "observed": "修正后重拍，同为整页 fit 7% 的 2560×1440 截图。右侧 Styles 面板的 8 个 Layout guide styles 全部可辨：D-Desktop-1440px-12col、D-Tablet-768px-8col、D-Mobile-375px-4col、P-A4-Portrait-210x297mm、P-A4-Landscape-297x210mm、P-Card-90x54mm、P-A3-Poster-297x420mm、P-Rollup-800x2000mm。"
+      "observed": "修正后重拍，Pillow ImageGrab 截取，同为整页 fit 7% 的 2560×1440 PNG。独立 RapidOCR 识别到右侧 Styles 面板的 8 个 Layout guide styles 名称：D-Desktop-1440px-12col、D-Tablet-768px-8col、D-Mobile-375px-4col、P-A4-Portrait-210x297mm、P-A4-Landscape-297x210mm、P-Card-90x54mm、P-A3-Poster-297x420mm、P-Rollup-800x2000mm。"
     },
     {
       "evidence_id": "screenshot_demo_desktop",
       "file": "docs/screenshots/figma-demo-desktop.png",
-      "observed": "修正后重拍，73% 缩放。选中示范 01（Desktop1440 · 会员网络首页｜1440×960px｜D-Desktop-1440px-12col）；右侧 Frame 面板 X=0、Y=1100、W=1440、H=960。画布中文示范内容「让每一次会面 都发生在对的网络里」「会员名录/空间日历/资源对接」可见；顶部横幅 D-Desktop-1440px-12col · 12 栏 · 栏距 24 px · 边距 32 px、版心 1376×896 px。"
+      "observed": "修正后重拍，Pillow ImageGrab 截取，73% 缩放。独立 RapidOCR 识别到选中示范 01（Desktop1440 · 会员网络首页｜1440×960px｜D-Desktop-1440px-12col）、右侧 Frame 面板 X=0、Y=1100、W=1440、H=960、画布中文文案「让每一次会面 都发生在对的网络里」「会员名录/空间日历/资源对接」，以及顶部横幅 D-Desktop-1440px-12col · 12 栏 · 栏距 24 px · 边距 32 px、版心 1376×896 px。"
     },
     {
       "evidence_id": "screenshot_demo_print",
       "file": "docs/screenshots/figma-demo-print.png",
-      "observed": "修正后重拍，64% 缩放。选中示范 04（A4纵向 · 年度报告封面｜画板 216×303mm｜P-A4-Portrait-210x297mm）；右侧 Frame 面板 X=2883、Y=1100、W=816.38、H=1145.2；底部 Layout guide 指向 P-A4-Portrait-210x297mm。画布中文「会员空间 年度报告 2026」可辨，左侧相邻示范 03（Mobile）也可见。"
+      "observed": "修正后重拍，Pillow ImageGrab 截取，64% 缩放。独立 RapidOCR 识别到选中示范 04（A4纵向 · 年度报告封面｜画板 216×303mm｜P-A4-Portrait-210x297mm）、右侧 Frame 面板 X=2883、Y=1100、W=816.38、H=1145.2、底部 Layout guide 的 P-A4-Portrait-210x297mm、画布中文「会员空间 年度报告 2026」，以及左侧相邻示范 03（Mobile）标题。"
     },
     {
       "evidence_id": "screenshot_spec_page",
       "file": "docs/screenshots/figma-spec-page.png",
-      "observed": "修正后重拍，选中规范页 01 · 网格总览，92% 缩放。中文标题「版式网格规范」、副题「Layout Grid Specification · 数字端与印刷端共 8 套版式网格」、数字端/印刷端两表、样式行及规范信息可读；画板 px 列可见 1440 × 960 / 768 × 1024 / 375 × 800，OCR 与目视均未见 undefined。"
+      "observed": "修正后重拍，Pillow ImageGrab 截取，选中规范页 01 · 网格总览，92% 缩放。独立 RapidOCR 识别到中文标题「版式网格规范」、副题「Layout Grid Specification · 数字端与印刷端共 8 套版式网格」、数字端/印刷端两表、样式行及规范信息。PDF 数值另由 PyMuPDF 从最终 PDF 文本提取核对：画板 px 列为 1440 × 960、768 × 1024、375 × 800，全文无 undefined、NaN 或 [object Object]。"
     }
   ],
   "corrections": [
-    "The first real export contained six literal undefined cells (three digital 画板 px values each rendered as undefined × undefined) on spec page 01 because runtime table code referenced absent canvasW/canvasH fields. The operator detected it, runtime source was corrected to frameW/frameH, the mock gained a no-undefined/NaN regression assertion (170/170), and code.js was rebuilt to 197164 bytes. Figma was rerun and all seven evidence binaries were regenerated. Only the corrected run is recorded here; the final PDF extracts 1440 × 960, 768 × 1024 and 375 × 800 on page 1 with zero undefined/NaN tokens."
+    "The first real export contained six literal undefined cells (three digital 画板 px values each rendered as undefined × undefined) on spec page 01 because runtime table code referenced absent canvasW/canvasH fields. The defect was caught in review before delivery, runtime source was corrected to frameW/frameH, the mock gained a no-undefined/NaN regression assertion (170/170), and code.js was rebuilt to 197164 bytes. Figma was rerun and all seven evidence binaries were regenerated. Only the corrected run is recorded here; PyMuPDF extracts 1440 × 960, 768 × 1024 and 375 × 800 on page 1 with zero undefined/NaN tokens."
   ],
   "limitations": [
     "No Figma cloud share link exists. Evidence is a local .fig copy saved from a blank local Untitled document; Save local copy carries no version history or comments and opens as a new file on reimport.",
-    "The run is an operator-driven Figma Desktop session on Windows (operator-driven Windows UI Automation TogglePattern for the plugin plus manual operator menu and screenshot actions); Figma MCP and mock UI were not used. The Node mock is a model/API check, not runtime evidence.",
-    "The observed runtime font family is unknown: the screenshots did not expose it and it was not directly read. Chinese rendering is evidenced indirectly by 1475 extracted CJK characters in the actual PDF; no font warning was observed, but a runtime family name is not asserted.",
-    "A corrected rerun did execute in the same Untitled document after the plugin was rebuilt, and the final UI showed only Page 1 plus one 08 版式网格 page and exactly 8 styles. Earlier extra Ctrl+Alt+P / UIA trigger attempts showed no visible second rebuild; exact style-ID reuse, duplicate cleanup and multiple extra reruns are verified by the pure mock rather than individually observed in the real UI.",
-    "Individual settings dialogs for all eight styles were not opened. Exact names/count were observed in the right styles list; both grid patterns are what the successfully executed plugin writes and are consistent with guides, bindings and the exported PDF mapping.",
-    "Scope is layout geometry and spacing only; no print ICC/colour management or physical proof. Rollup is built at 1:1 and inspected zoomed. All demo brands, persons and scenes are fictional."
+    "The run is an operator-driven AI-agent Figma Desktop session on Windows (Windows UI Automation TogglePattern for the plugin plus Figma menu actions; Pillow ImageGrab captures and independent RapidOCR for screenshot readings). Figma MCP and mock UI were not used. The Node mock is a model/API check, not runtime evidence.",
+    "The runtime font family is unknown: it was not directly read and the OCR observations did not extract structured font metadata. Chinese rendering is evidenced indirectly by 1475 extracted CJK characters in the actual PDF; no font warning was captured by OCR, but a runtime family name is not asserted.",
+    "A corrected rerun did execute in the same Untitled document after the plugin was rebuilt, and the final OCR readings and operator checks showed only Page 1 plus one 08 版式网格 page and exactly 8 styles. Earlier extra Ctrl+Alt+P / UIA trigger attempts showed no reported second rebuild; exact style-ID reuse, duplicate cleanup and multiple extra reruns are verified by the pure mock rather than individually observed in the real UI.",
+    "Individual settings dialogs for all eight styles were not opened. Exact names/count were read by RapidOCR in the right styles list; both grid patterns are what the successfully executed plugin writes and are consistent with guides, bindings and the exported PDF mapping.",
+    "Scope is layout geometry and spacing only; no print ICC/colour management or physical proof. Rollup is built at 1:1 and displayed zoomed for observation. All demo brands, persons and scenes are fictional."
   ]
 }
