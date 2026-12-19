@@ -9,10 +9,11 @@ Writes:
     docs/grid-spec.md             grid parameter tables and closure formulas
     docs/spacing-system.md        8-step spacing table
     docs/sample-layouts.md        element placement rules for each demo
-    spec/grid-spec.pdf            ASCII specification PDF (no external deps)
+    spec/grid-spec.pdf            fallback ASCII PDF when no Figma export is present
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import sys
@@ -342,6 +343,9 @@ def write_sample_layouts(styles, layouts):
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Rebuild layouts, documentation and the fallback PDF. A real Figma-exported spec/grid-spec.pdf is preserved unless --regenerate-ascii-pdf is explicitly requested.")
+    parser.add_argument("--regenerate-ascii-pdf", action="store_true", help="replace spec/grid-spec.pdf with the legacy ASCII fallback even after Figma evidence exists")
+    args = parser.parse_args()
     styles = g.load_styles()
     layouts = g.load_layouts()
     smap = g.by_id(styles)
@@ -383,9 +387,20 @@ def main():
     write_grid_spec(styles)
     write_spacing(read_spacing())
     write_sample_layouts(styles, layouts)
-    pdfspec.build(styles, read_spacing(), g.ROOT / "spec" / "grid-spec.pdf")
+    pdf_path = g.ROOT / "spec" / "grid-spec.pdf"
+    evidence_record = g.ROOT / "docs" / "checks" / "ac1-figma-run.json"
+    legacy_pdf = pdf_path.exists() and b"MEMBER SPACE PLATFORM" in pdf_path.read_bytes()[:4096]
+    if args.regenerate_ascii_pdf:
+        pdfspec.build(styles, read_spacing(), pdf_path)
+        pdf_note = "replaced spec/grid-spec.pdf with ASCII fallback"
+    elif evidence_record.exists() or (pdf_path.exists() and not legacy_pdf):
+        pdf_note = "preserved spec/grid-spec.pdf (Figma export evidence; pass --regenerate-ascii-pdf to replace it with the fallback)"
+    else:
+        pdfspec.build(styles, read_spacing(), pdf_path)
+        pdf_note = "wrote spec/grid-spec.pdf (fallback; no Figma export evidence yet)"
     print(f"built layouts={len(layouts)} styles={len(styles)}")
-    print("wrote docs/grid-spec.md docs/spacing-system.md docs/sample-layouts.md spec/grid-spec.pdf")
+    print("wrote docs/grid-spec.md docs/spacing-system.md docs/sample-layouts.md")
+    print(pdf_note)
 
 
 if __name__ == "__main__":

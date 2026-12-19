@@ -1,0 +1,560 @@
+{
+  "schema": "clawhunt-2726-figma-evidence-check/1",
+  "command": "node tools/check_figma_evidence.mjs",
+  "scope": "figma_desktop_runtime_evidence_integrity",
+  "ok": true,
+  "passed": 99,
+  "total": 99,
+  "runRecord": {
+    "path": "docs/checks/ac1-figma-run.json",
+    "sha256": "B4CAB53723892835D683356A7B171EDD046F46976354EE4D3009C2085026DE73"
+  },
+  "evidence": [
+    {
+      "id": "figma_local_copy",
+      "path": "figma/2726-layout-grid.fig",
+      "bytes": 418929,
+      "sha256": "F757D092D92156E5F5F9ADF0A62F5DA6FD545F437871CDC49FBAB9A0FE4D066F"
+    },
+    {
+      "id": "spec_pdf",
+      "path": "spec/grid-spec.pdf",
+      "bytes": 4070051,
+      "sha256": "6F617E4ED98854FDAC2B84D7C2BEF63AA6701D705B586E89281FEF9A3B20D0A8"
+    },
+    {
+      "id": "screenshot_overview",
+      "path": "docs/screenshots/figma-overview.png",
+      "bytes": 385465,
+      "sha256": "32385F00019FF73E683F3D3B7AF83035C117C4042A65B2F97E4DA5CC5C5A7DC3"
+    },
+    {
+      "id": "screenshot_local_styles",
+      "path": "docs/screenshots/figma-local-styles.png",
+      "bytes": 385979,
+      "sha256": "0DB59C61988C23A5A584FF8F12412388CB62B7D494D3ADE82843B5D06B8096B1"
+    },
+    {
+      "id": "screenshot_demo_desktop",
+      "path": "docs/screenshots/figma-demo-desktop.png",
+      "bytes": 410839,
+      "sha256": "E8C26134F69441ABDBF5F4B6617E3C0AF0F256B3BD75BCE55B715EB627F1897F"
+    },
+    {
+      "id": "screenshot_demo_print",
+      "path": "docs/screenshots/figma-demo-print.png",
+      "bytes": 403119,
+      "sha256": "C0092CB45B7833B93FF35E2D9A2B1984272D10710C7D94E1B82E590A4BCC99E4"
+    },
+    {
+      "id": "screenshot_spec_page",
+      "path": "docs/screenshots/figma-spec-page.png",
+      "bytes": 449128,
+      "sha256": "3D784943DD8B53A25643F08AF08FCB472D432577A4B123D3D23363B6F547E663"
+    }
+  ],
+  "pdfProbe": {
+    "page_count": 11,
+    "cjk_chars": 1475,
+    "extraction": "PyMuPDF",
+    "producer": "Figma",
+    "creator": "Figma"
+  },
+  "checks": [
+    {
+      "name": "record_schema",
+      "pass": true,
+      "detail": "clawhunt-2726-figma-run/1"
+    },
+    {
+      "name": "record_order_rework_target",
+      "pass": true,
+      "detail": "2726/1/v2"
+    },
+    {
+      "name": "record_is_runtime_scope",
+      "pass": true,
+      "detail": "figma_desktop_runtime_evidence"
+    },
+    {
+      "name": "record_date_present",
+      "pass": true,
+      "detail": "2026-12-19"
+    },
+    {
+      "name": "runtime_app_version_platform",
+      "pass": true,
+      "detail": "Figma Desktop / 126.12.8 / Windows"
+    },
+    {
+      "name": "runtime_method_import_manifest_and_run",
+      "pass": true,
+      "detail": "5 recorded steps"
+    },
+    {
+      "name": "runtime_method_save_local_copy",
+      "pass": true,
+      "detail": "Save local copy step recorded"
+    },
+    {
+      "name": "runtime_method_export_frames_pdf",
+      "pass": true,
+      "detail": "Export frames to PDF step recorded"
+    },
+    {
+      "name": "runtime_is_operator_driven_not_mcp_or_mock",
+      "pass": true,
+      "detail": "[\"operator-driven Windows UI Automation (UIA) CheckBox TogglePattern to Run the plugin\",\"operator File menu actions for Save local copy and Export frames to PDF; manual screenshot handling\"]"
+    },
+    {
+      "name": "runtime_document_named_untitled",
+      "pass": true,
+      "detail": "Untitled - Figma"
+    },
+    {
+      "name": "runtime_no_cloud_share_link",
+      "pass": true,
+      "detail": "share_url=null"
+    },
+    {
+      "name": "manifest_live_id_and_entry",
+      "pass": true,
+      "detail": "clawhunt-2726-layout-grid-builder / code.js"
+    },
+    {
+      "name": "manifest_live_name_api_editor",
+      "pass": true,
+      "detail": "ClawHunt 2726 · 版式网格规范生成器"
+    },
+    {
+      "name": "plugin_live_path_bytes_sha256",
+      "pass": true,
+      "detail": "197164 bytes after CRLF→LF / 34D279BB210A62DA17F8E2F4B7D2240F214FF589AB56527CE1EC846EE55A1AE9"
+    },
+    {
+      "name": "mock_report_ok_and_same_plugin",
+      "pass": true,
+      "detail": "170/170 mock checks; plugin sha matches=true"
+    },
+    {
+      "name": "runtime_guard_in_generated_code",
+      "pass": true,
+      "detail": "real async layout-grid APIs are present in code.js"
+    },
+    {
+      "name": "result_page_name",
+      "pass": true,
+      "detail": "08 版式网格"
+    },
+    {
+      "name": "result_page_frame_count_11",
+      "pass": true,
+      "detail": "top_level_frames=11"
+    },
+    {
+      "name": "result_local_style_count_8",
+      "pass": true,
+      "detail": "declared=8 listed=8"
+    },
+    {
+      "name": "grid_style_names_exact_and_ordered",
+      "pass": true,
+      "detail": "D-Desktop-1440px-12col, D-Tablet-768px-8col, D-Mobile-375px-4col, P-A4-Portrait-210x297mm, P-A4-Landscape-297x210mm, P-Card-90x54mm, P-A3-Poster-297x420mm, P-Rollup-800x2000mm"
+    },
+    {
+      "name": "grid_style_runtime:D-Desktop-1440px-12col",
+      "pass": true,
+      "detail": "surface=digital; grids=COLUMNS+ROWS"
+    },
+    {
+      "name": "grid_style_runtime:D-Tablet-768px-8col",
+      "pass": true,
+      "detail": "surface=digital; grids=COLUMNS+ROWS"
+    },
+    {
+      "name": "grid_style_runtime:D-Mobile-375px-4col",
+      "pass": true,
+      "detail": "surface=digital; grids=COLUMNS+ROWS"
+    },
+    {
+      "name": "grid_style_runtime:P-A4-Portrait-210x297mm",
+      "pass": true,
+      "detail": "surface=print; grids=COLUMNS+ROWS"
+    },
+    {
+      "name": "grid_style_runtime:P-A4-Landscape-297x210mm",
+      "pass": true,
+      "detail": "surface=print; grids=COLUMNS+ROWS"
+    },
+    {
+      "name": "grid_style_runtime:P-Card-90x54mm",
+      "pass": true,
+      "detail": "surface=print; grids=COLUMNS+ROWS"
+    },
+    {
+      "name": "grid_style_runtime:P-A3-Poster-297x420mm",
+      "pass": true,
+      "detail": "surface=print; grids=COLUMNS+ROWS"
+    },
+    {
+      "name": "grid_style_runtime:P-Rollup-800x2000mm",
+      "pass": true,
+      "detail": "surface=print; grids=COLUMNS+ROWS"
+    },
+    {
+      "name": "three_spec_frames_exact_names",
+      "pass": true,
+      "detail": "规范页 01 · 网格总览 | 规范页 02 · 印刷网格标注与标志规则 | 规范页 03 · 间距体系与 Figma 映射"
+    },
+    {
+      "name": "three_spec_frames_a4_landscape_px",
+      "pass": true,
+      "detail": "1122.52×793.701 | 1122.52×793.701 | 1122.52×793.701"
+    },
+    {
+      "name": "eight_demo_frames_one_per_style",
+      "pass": true,
+      "detail": "demos=8"
+    },
+    {
+      "name": "demo_frame_runtime:layout-01-desktop-1440",
+      "pass": true,
+      "detail": "示范 01｜Desktop 1440 · 会员网络首页｜1440×960 px｜D-Desktop-1440px-12col; style=D-Desktop-1440px-12col; bound=true; 1440×960 (expected 1440×960)"
+    },
+    {
+      "name": "demo_frame_runtime:layout-02-tablet-768",
+      "pass": true,
+      "detail": "示范 02｜Tablet 768 · 会员资料室｜768×1024 px｜D-Tablet-768px-8col; style=D-Tablet-768px-8col; bound=true; 768×1024 (expected 768×1024)"
+    },
+    {
+      "name": "demo_frame_runtime:layout-03-mobile-375",
+      "pass": true,
+      "detail": "示范 03｜Mobile 375 · 会员端首页｜375×800 px｜D-Mobile-375px-4col; style=D-Mobile-375px-4col; bound=true; 375×800 (expected 375×800)"
+    },
+    {
+      "name": "demo_frame_runtime:layout-04-a4-portrait",
+      "pass": true,
+      "detail": "示范 04｜A4 纵向 · 年度报告封面｜画板 216×303 mm｜P-A4-Portrait-210x297mm; style=P-A4-Portrait-210x297mm; bound=true; 816.378×1145.197 (expected 816.378×1145.197)"
+    },
+    {
+      "name": "demo_frame_runtime:layout-05-a4-landscape",
+      "pass": true,
+      "detail": "示范 05｜A4 横向 · 对接工作台｜画板 303×216 mm｜P-A4-Landscape-297x210mm; style=P-A4-Landscape-297x210mm; bound=true; 1145.197×816.378 (expected 1145.197×816.378)"
+    },
+    {
+      "name": "demo_frame_runtime:layout-06-card-90x54",
+      "pass": true,
+      "detail": "示范 06｜名片 90×54 · 顾问名片｜画板 94×58 mm｜P-Card-90x54mm; style=P-Card-90x54mm; bound=true; 355.276×219.213 (expected 355.276×219.213)"
+    },
+    {
+      "name": "demo_frame_runtime:layout-07-a3-poster",
+      "pass": true,
+      "detail": "示范 07｜A3 海报 · 城市会员开放日｜画板 303×426 mm｜P-A3-Poster-297x420mm; style=P-A3-Poster-297x420mm; bound=true; 1145.197×1610.079 (expected 1145.197×1610.079)"
+    },
+    {
+      "name": "demo_frame_runtime:layout-08-rollup-800x2000",
+      "pass": true,
+      "detail": "示范 08｜易拉宝 800×2000 · 会员招募｜画板 820×2020 mm｜P-Rollup-800x2000mm; style=P-Rollup-800x2000mm; bound=true; 3099.213×7634.646 (expected 3099.213×7634.646)"
+    },
+    {
+      "name": "runtime_spec_text_chinese",
+      "pass": true,
+      "detail": "zh-CN"
+    },
+    {
+      "name": "record_pdf_pages_11_in_reading_order",
+      "pass": true,
+      "detail": "11 pages; order matches 3 spec + 8 demos=true"
+    },
+    {
+      "name": "record_pdf_marked_chinese_not_ascii",
+      "pass": true,
+      "detail": "chinese_text=true; fallback_ascii=false"
+    },
+    {
+      "name": "seven_required_evidence_ids_and_paths",
+      "pass": true,
+      "detail": "figma_local_copy, spec_pdf, screenshot_overview, screenshot_local_styles, screenshot_demo_desktop, screenshot_demo_print, screenshot_spec_page"
+    },
+    {
+      "name": "evidence_paths_unique_and_inside_repo",
+      "pass": true,
+      "detail": "7 declared files"
+    },
+    {
+      "name": "declared:figma/2726-layout-grid.fig",
+      "pass": true,
+      "detail": "418929 bytes; media=application/octet-stream"
+    },
+    {
+      "name": "bytes:figma/2726-layout-grid.fig",
+      "pass": true,
+      "detail": "418929 vs 418929"
+    },
+    {
+      "name": "sha256:figma/2726-layout-grid.fig",
+      "pass": true,
+      "detail": "F757D092D92156E5F5F9ADF0A62F5DA6FD545F437871CDC49FBAB9A0FE4D066F"
+    },
+    {
+      "name": "declared:spec/grid-spec.pdf",
+      "pass": true,
+      "detail": "4070051 bytes; media=application/pdf"
+    },
+    {
+      "name": "bytes:spec/grid-spec.pdf",
+      "pass": true,
+      "detail": "4070051 vs 4070051"
+    },
+    {
+      "name": "sha256:spec/grid-spec.pdf",
+      "pass": true,
+      "detail": "6F617E4ED98854FDAC2B84D7C2BEF63AA6701D705B586E89281FEF9A3B20D0A8"
+    },
+    {
+      "name": "declared:docs/screenshots/figma-overview.png",
+      "pass": true,
+      "detail": "385465 bytes; media=image/png"
+    },
+    {
+      "name": "bytes:docs/screenshots/figma-overview.png",
+      "pass": true,
+      "detail": "385465 vs 385465"
+    },
+    {
+      "name": "sha256:docs/screenshots/figma-overview.png",
+      "pass": true,
+      "detail": "32385F00019FF73E683F3D3B7AF83035C117C4042A65B2F97E4DA5CC5C5A7DC3"
+    },
+    {
+      "name": "declared:docs/screenshots/figma-local-styles.png",
+      "pass": true,
+      "detail": "385979 bytes; media=image/png"
+    },
+    {
+      "name": "bytes:docs/screenshots/figma-local-styles.png",
+      "pass": true,
+      "detail": "385979 vs 385979"
+    },
+    {
+      "name": "sha256:docs/screenshots/figma-local-styles.png",
+      "pass": true,
+      "detail": "0DB59C61988C23A5A584FF8F12412388CB62B7D494D3ADE82843B5D06B8096B1"
+    },
+    {
+      "name": "declared:docs/screenshots/figma-demo-desktop.png",
+      "pass": true,
+      "detail": "410839 bytes; media=image/png"
+    },
+    {
+      "name": "bytes:docs/screenshots/figma-demo-desktop.png",
+      "pass": true,
+      "detail": "410839 vs 410839"
+    },
+    {
+      "name": "sha256:docs/screenshots/figma-demo-desktop.png",
+      "pass": true,
+      "detail": "E8C26134F69441ABDBF5F4B6617E3C0AF0F256B3BD75BCE55B715EB627F1897F"
+    },
+    {
+      "name": "declared:docs/screenshots/figma-demo-print.png",
+      "pass": true,
+      "detail": "403119 bytes; media=image/png"
+    },
+    {
+      "name": "bytes:docs/screenshots/figma-demo-print.png",
+      "pass": true,
+      "detail": "403119 vs 403119"
+    },
+    {
+      "name": "sha256:docs/screenshots/figma-demo-print.png",
+      "pass": true,
+      "detail": "C0092CB45B7833B93FF35E2D9A2B1984272D10710C7D94E1B82E590A4BCC99E4"
+    },
+    {
+      "name": "declared:docs/screenshots/figma-spec-page.png",
+      "pass": true,
+      "detail": "449128 bytes; media=image/png"
+    },
+    {
+      "name": "bytes:docs/screenshots/figma-spec-page.png",
+      "pass": true,
+      "detail": "449128 vs 449128"
+    },
+    {
+      "name": "sha256:docs/screenshots/figma-spec-page.png",
+      "pass": true,
+      "detail": "3D784943DD8B53A25643F08AF08FCB472D432577A4B123D3D23363B6F547E663"
+    },
+    {
+      "name": "fig_is_zip_magic",
+      "pass": true,
+      "detail": "504b0304"
+    },
+    {
+      "name": "fig_zip_has_canvas_thumbnail_meta",
+      "pass": true,
+      "detail": "canvas.fig, thumbnail.png, meta.json"
+    },
+    {
+      "name": "fig_zip_entries_declared",
+      "pass": true,
+      "detail": "canvas.fig, thumbnail.png, meta.json"
+    },
+    {
+      "name": "fig_entry:canvas.fig",
+      "pass": true,
+      "detail": "410050 bytes / 45A6403BFFB027053D243FC8590C748DDBE8791E9C42AF9A525BE461AD0576C7"
+    },
+    {
+      "name": "fig_entry:thumbnail.png",
+      "pass": true,
+      "detail": "7845 bytes / BA587F378F60B663F9E624A03C63495106436C0CAA23BF3C73D6129AFC561F01"
+    },
+    {
+      "name": "fig_entry:meta.json",
+      "pass": true,
+      "detail": "333 bytes / 5AEED3CDAE880A5A29BD83740BEB585C583517FEB5102D1A794B5224EEA27834"
+    },
+    {
+      "name": "fig_meta_file_name_and_exported_at",
+      "pass": true,
+      "detail": "Untitled / 2026-12-19T11:12:07.269Z"
+    },
+    {
+      "name": "fig_meta_thumbnail_size_declared",
+      "pass": true,
+      "detail": "242×400"
+    },
+    {
+      "name": "pdf_signature",
+      "pass": true,
+      "detail": "%PDF-1.7"
+    },
+    {
+      "name": "pdf_not_legacy_ascii_fallback",
+      "pass": true,
+      "detail": "legacy ASCII marker absent=true"
+    },
+    {
+      "name": "pdf_probe_readable",
+      "pass": true,
+      "detail": "pages=11; extraction=PyMuPDF; producer=Figma; creator=Figma"
+    },
+    {
+      "name": "pdf_probe_matches_hash",
+      "pass": true,
+      "detail": "sha=6F617E4ED98854FDAC2B84D7C2BEF63AA6701D705B586E89281FEF9A3B20D0A8; pages=11; cjk_chars=1475"
+    },
+    {
+      "name": "pdf_export_has_chinese_text",
+      "pass": true,
+      "detail": "cjk_chars=1475"
+    },
+    {
+      "name": "pdf_text_no_undefined_nan_or_object",
+      "pass": true,
+      "detail": "no undefined / NaN / [object Object] in any extracted page"
+    },
+    {
+      "name": "pdf_page_one_digital_canvas_px",
+      "pass": true,
+      "detail": "D-Desktop-1440px-12col=1440×960; D-Tablet-768px-8col=768×1024; D-Mobile-375px-4col=375×800"
+    },
+    {
+      "name": "pdf_text_names_style:D-Desktop-1440px-12col",
+      "pass": true,
+      "detail": "present=true"
+    },
+    {
+      "name": "pdf_text_names_style:D-Tablet-768px-8col",
+      "pass": true,
+      "detail": "present=true"
+    },
+    {
+      "name": "pdf_text_names_style:D-Mobile-375px-4col",
+      "pass": true,
+      "detail": "present=true"
+    },
+    {
+      "name": "pdf_text_names_style:P-A4-Portrait-210x297mm",
+      "pass": true,
+      "detail": "present=true"
+    },
+    {
+      "name": "pdf_text_names_style:P-A4-Landscape-297x210mm",
+      "pass": true,
+      "detail": "present=true"
+    },
+    {
+      "name": "pdf_text_names_style:P-Card-90x54mm",
+      "pass": true,
+      "detail": "present=true"
+    },
+    {
+      "name": "pdf_text_names_style:P-A3-Poster-297x420mm",
+      "pass": true,
+      "detail": "present=true"
+    },
+    {
+      "name": "pdf_text_names_style:P-Rollup-800x2000mm",
+      "pass": true,
+      "detail": "present=true"
+    },
+    {
+      "name": "pdf_text_sidecar_exists",
+      "pass": true,
+      "detail": "docs/checks/grid-spec-pdf-text.json"
+    },
+    {
+      "name": "pdf_text_sidecar_bound_to_pdf",
+      "pass": true,
+      "detail": "sha match=true; pages match=true; extraction=PyMuPDF"
+    },
+    {
+      "name": "runtime_fonts_cjk_observed",
+      "pass": true,
+      "detail": "{\"family\":null,\"family_directly_read\":false,\"cjk\":true,\"basis\":\"PDF text extraction found 1475 CJK characters with readable Chinese spec and demo content. Plugin prefers Noto Sans SC (mock run uses it); the real runtime family was not directly read and no font-failure warning was seen, so no runtime family name is asserted.\",\"pdf_cjk_chars\":1475}"
+    },
+    {
+      "name": "image_header:docs/screenshots/figma-overview.png",
+      "pass": true,
+      "detail": "{\"format\":\"PNG\",\"width\":2560,\"height\":1440,\"bitDepth\":8,\"colorType\":2,\"mode\":\"RGB\"} declared=PNG 2560×1440 RGB"
+    },
+    {
+      "name": "image_header:docs/screenshots/figma-local-styles.png",
+      "pass": true,
+      "detail": "{\"format\":\"PNG\",\"width\":2560,\"height\":1440,\"bitDepth\":8,\"colorType\":2,\"mode\":\"RGB\"} declared=PNG 2560×1440 RGB"
+    },
+    {
+      "name": "image_header:docs/screenshots/figma-demo-desktop.png",
+      "pass": true,
+      "detail": "{\"format\":\"PNG\",\"width\":2560,\"height\":1440,\"bitDepth\":8,\"colorType\":2,\"mode\":\"RGB\"} declared=PNG 2560×1440 RGB"
+    },
+    {
+      "name": "image_header:docs/screenshots/figma-demo-print.png",
+      "pass": true,
+      "detail": "{\"format\":\"PNG\",\"width\":2560,\"height\":1440,\"bitDepth\":8,\"colorType\":2,\"mode\":\"RGB\"} declared=PNG 2560×1440 RGB"
+    },
+    {
+      "name": "image_header:docs/screenshots/figma-spec-page.png",
+      "pass": true,
+      "detail": "{\"format\":\"PNG\",\"width\":2560,\"height\":1440,\"bitDepth\":8,\"colorType\":2,\"mode\":\"RGB\"} declared=PNG 2560×1440 RGB"
+    },
+    {
+      "name": "ocr_method_is_truthful_visual_inspection",
+      "pass": true,
+      "detail": "Operator/session visual inspection of the real screenshots plus OCR-sampled screen readings transcribed for this record; no standalone automated OCR engine is claimed. The toast had already disappeared before sampling and was not captured."
+    },
+    {
+      "name": "ocr_observations_for_every_screenshot",
+      "pass": true,
+      "detail": "5 observations for 5 screenshots"
+    },
+    {
+      "name": "limitations_are_explicit",
+      "pass": true,
+      "detail": "6 limitation notes"
+    }
+  ]
+}

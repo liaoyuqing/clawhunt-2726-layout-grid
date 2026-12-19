@@ -1,0 +1,5 @@
+Figma plugin pure mock checks: 170/170 passed
+Scope: model + documented-API mock only; NOT Figma Desktop runtime evidence.
+Plugin: 197164 bytes; first run stats: created pages=1, grid styles=8, SVG imports=8, native text nodes=276; fonts=Noto Sans SC
+After reruns: local styles (incl. final unrelated test) = 9; sample first style id=G:0003
+PASS

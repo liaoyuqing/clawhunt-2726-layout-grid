@@ -11,9 +11,13 @@ No third-party packages are required.
 """
 from __future__ import annotations
 
+import argparse
 import csv
+import hashlib
 import json
 import re
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -57,6 +61,30 @@ class Report:
 
 def json_load(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def extract_pdf_pages(path=PDF):
+    """Read the legacy ASCII PDF or the real Figma-exported PDF.
+"""
+    raw = Path(path).read_bytes()
+    if b"MEMBER SPACE PLATFORM" in raw[:4096]:
+        return [raw.decode("latin-1", "replace")]
+    try:
+        import pdf_probe
+        return pdf_probe.extract_pages(path)
+    except Exception as exc:
+        sidecar = CHECKS / "grid-spec-pdf-text.json"
+        if sidecar.exists():
+            payload = json_load(sidecar)
+            digest = hashlib.sha256(raw).hexdigest().upper()
+            if payload.get("pdf_sha256", "").upper() == digest:
+                return [page["text"] for page in payload["pages"]]
+            raise RuntimeError("PDF text sidecar is bound to a different PDF hash") from exc
+        raise RuntimeError("PyMuPDF/pypdf unavailable and no hash-bound PDF text sidecar") from exc
+
+
+def pdf_text():
+    return "\n".join(extract_pdf_pages())
 
 
 def rects_overlap(a, b):
@@ -219,25 +247,115 @@ def check_ac4(rep, styles):
     if not PDF.exists():
         rep.add("AC4", "pdf-exists", False, "spec/grid-spec.pdf missing")
         return
-    pdf_text = PDF.read_text(encoding="latin-1", errors="replace")
+    raw_pdf = PDF.read_bytes()
+    legacy_pdf = b"MEMBER SPACE PLATFORM" in raw_pdf[:4096]
+    pdf_text = (raw_pdf.decode("latin-1", "replace") if legacy_pdf
+                else "\n".join(extract_pdf_pages(PDF)))
     rep.add("AC4", "pdf-exists", True, f"bytes={PDF.stat().st_size}")
     for style in print_styles:
         geo = g.geometry(style)
         expected = (f'{style["name"]}: bleed {g.fmt(style["bleed"])} mm, '
                     f'safe {g.fmt(style["safe"])} mm, content '
                     f'{g.fmt(geo["content_w"])} x {g.fmt(geo["content_h"])} mm')
-        rep.add("AC4", f'pdf-marks-{style["id"]}', expected in pdf_text, expected)
+        if legacy_pdf:
+            rep.add("AC4", f'pdf-marks-{style["id"]}', expected in pdf_text, expected)
+        else:
+            # The real Figma export carries Chinese tables. Each print row names
+            # trim, bleed, safe and type-area mm values; all five are checked.
+            needle = re.compile(
+                re.escape(style["name"]) + r"\s+" +
+                re.escape(f'{g.fmt(style["trim"]["width"])} × {g.fmt(style["trim"]["height"])}') + r"\s+" +
+                re.escape(g.fmt(style["bleed"])) + r"\s+" +
+                re.escape(g.fmt(style["safe"])) +
+                r"[\s\S]{0,80}?" +
+                re.escape(f'{g.fmt(geo["content_w"])} × {g.fmt(geo["content_h"])}')
+            )
+            rep.add("AC4", f'pdf-marks-{style["id"]}', bool(needle.search(pdf_text)),
+                    f'{style["name"]}: trim, bleed, safe and content mm in real Figma PDF')
     card = next(s for s in print_styles if s["id"] == "card-90x54")
     rep.add("AC4", "card-bleed-2", float(card["bleed"]) == 2.0, f'bleed={card["bleed"]} mm')
     rep.add("AC4", "card-safe-4", float(card["safe"]) == 4.0, f'safe={card["safe"]} mm')
     rollup = next(s for s in print_styles if s["id"] == "rollup-800x2000")
     rep.add("AC4", "rollup-800x2000", (float(rollup["trim"]["width"]), float(rollup["trim"]["height"])) == (800, 2000),
             f'trim={g.fmt(rollup["trim"]["width"])}x{g.fmt(rollup["trim"]["height"])} mm')
-    rep.add("AC4", "rollup-mm-in-pdf", "800 x 2000" in pdf_text, "800 x 2000 present")
+    rollup_needle = "800 x 2000" if legacy_pdf else "800 × 2000"
+    rep.add("AC4", "rollup-mm-in-pdf", rollup_needle in pdf_text, f"{rollup_needle} present")
     rep.add("AC4", "units-mm", pdf_text.count(" mm") >= 10, f'mm-mentions={pdf_text.count(" mm")}')
 
 
-def main():
+def _run_node(args):
+    node = shutil.which("node")
+    if not node:
+        return None, "Node.js was not found on PATH (Node 18+ is required for the Figma checks)"
+    try:
+        proc = subprocess.run([node] + args, cwd=ROOT, capture_output=True, text=True,
+                              encoding="utf-8", errors="replace", timeout=180)
+    except Exception as exc:  # noqa: BLE001 - report the concrete runner failure
+        return None, f"could not run node: {exc}"
+    output = (proc.stdout or "") + (proc.stderr or "")
+    if proc.returncode != 0:
+        return False, output.strip() or f"node exited {proc.returncode}"
+    return True, output.strip()
+
+
+def run_figma_aux(require_evidence=False):
+    """Run the Node-based Figma plugin mock and, when recorded, runtime evidence checks.
+
+    The four legacy AC groups above keep their 155 checks. These additional checks are
+    reported separately and never turn a model/mock result into runtime evidence.
+    """
+    lines = ["", "# FIGMA-PLUGIN-MOCK", "Scope: pure model + mock API only; NOT Figma runtime evidence."]
+    ok_all = True
+
+    status, output = _run_node(["tools/check_figma_plugin.mjs"])
+    if status is None:
+        ok_all = False
+        lines.extend(["# FIGMA-PLUGIN-MOCK", "FAIL " + output])
+        print("Figma plugin mock: FAIL - " + output)
+    else:
+        (CHECKS / "ac5-figma-plugin.log").write_text(output + "\n", encoding="utf-8")
+        lines.append(output if output else "FAIL node mock produced no output")
+        if output:
+            print("--- Figma plugin mock (pure model, not runtime evidence) ---")
+            print(output)
+        if not status:
+            ok_all = False
+
+    record = CHECKS / "ac1-figma-run.json"
+    if record.exists():
+        lines.extend(["", "# FIGMA-RUNTIME-EVIDENCE", "Scope: real Figma Desktop local run, verified against recorded hashes."])
+        status, output = _run_node(["tools/check_figma_evidence.mjs"])
+        if status is None:
+            ok_all = False
+            lines.extend(["# FIGMA-RUNTIME-EVIDENCE", "FAIL " + output])
+            print("Figma runtime evidence: FAIL - " + output)
+        else:
+            (CHECKS / "ac6-figma-evidence.log").write_text(output + "\n", encoding="utf-8")
+            lines.append(output if output else "FAIL node evidence check produced no output")
+            if output:
+                print("--- Figma Desktop runtime evidence ---")
+                print(output)
+            if not status:
+                ok_all = False
+    elif require_evidence:
+        ok_all = False
+        message = "FAIL runtime evidence has not been recorded: docs/checks/ac1-figma-run.json is missing"
+        lines.extend(["", "# FIGMA-RUNTIME-EVIDENCE", message])
+        (CHECKS / "ac6-figma-evidence.log").write_text(message + "\n", encoding="utf-8")
+        print(message)
+    else:
+        message = "PENDING runtime evidence has not been recorded yet; pass --require-evidence for the final gate"
+        lines.extend(["", "# FIGMA-RUNTIME-EVIDENCE", "PENDING " + message])
+        print("Figma runtime evidence: " + message)
+
+    return ok_all, "\n".join(lines)
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Run the 155 legacy AC checks plus Figma plugin mock/evidence checks.")
+    parser.add_argument("--require-evidence", action="store_true",
+                        help="fail when docs/checks/ac1-figma-run.json is absent (final delivery gate)")
+    args = parser.parse_args(argv)
     styles = g.load_styles()
     layouts = g.load_layouts()
     report = Report()
@@ -256,14 +374,15 @@ def main():
         lines.extend(grouped.get(ac, []))
     summary = "\n".join(lines)
     print(summary)
+    total = len(report.rows)
+    print(f"checks={total} failures={report.failures}")
+    ok_aux, aux_log = run_figma_aux(args.require_evidence)
+    (CHECKS / "summary.log").write_text(summary + "\n" + aux_log + "\n", encoding="utf-8")
     for ac in ("AC1", "AC2", "AC3", "AC4"):
         (CHECKS / f"{ac.lower()}.log").write_text(
             "\n".join(grouped.get(ac, [])) + "\n", encoding="utf-8")
-    (CHECKS / "summary.log").write_text(summary + "\n", encoding="utf-8")
-    total = len(report.rows)
-    print(f"checks={total} failures={report.failures}")
     print(f"summary written to docs/checks/summary.log")
-    return 0 if report.failures == 0 else 1
+    return 0 if report.failures == 0 and ok_aux else 1
 
 
 if __name__ == "__main__":

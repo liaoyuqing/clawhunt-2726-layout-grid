@@ -1,0 +1,1427 @@
+{
+  "schema": "clawhunt-2726-figma-plugin-mock-check/1",
+  "order": 2726,
+  "scope": "pure_model_and_mock_api_only_not_figma_runtime_evidence",
+  "command": "node tools/check_figma_plugin.mjs",
+  "ok": true,
+  "passed": 170,
+  "total": 170,
+  "plugin": {
+    "path": "figma/plugin/code.js",
+    "bytes": 197164,
+    "sha256": "34D279BB210A62DA17F8E2F4B7D2240F214FF589AB56527CE1EC846EE55A1AE9"
+  },
+  "sources": {
+    "styles": "A9141F7CE7C26754DAAE6EF284C23CBA716448FC8B5347152919FD1DEE9EF9E3",
+    "spacing": "D2444A1E7CB02216CD0D50A70D0A7FD0BCE196DA905E1BC27FFD5C87CB963A65",
+    "layouts": "A1735620F64F14BDB59D31A236BE67A9B65FB5F9F28883A0E7E3434D544B76E7"
+  },
+  "summary": {
+    "firstRunStats": {
+      "createPage": 1,
+      "createGridStyle": 8,
+      "createText": 276,
+      "createRectangle": 56,
+      "createFrame": 11,
+      "createNodeFromSvg": 8,
+      "loadFontAsync": 2,
+      "scrollAndZoom": 1
+    },
+    "firstRun": {
+      "page": "08 版式网格",
+      "pageId": "PAGE:0002",
+      "totalChildren": 11,
+      "frames": 11,
+      "demos": [
+        {
+          "name": "示范 01｜Desktop 1440 · 会员网络首页｜1440×960 px｜D-Desktop-1440px-12col",
+          "width": 1440,
+          "height": 960,
+          "styleId": "G:0003"
+        },
+        {
+          "name": "示范 02｜Tablet 768 · 会员资料室｜768×1024 px｜D-Tablet-768px-8col",
+          "width": 768,
+          "height": 1024,
+          "styleId": "G:0004"
+        },
+        {
+          "name": "示范 03｜Mobile 375 · 会员端首页｜375×800 px｜D-Mobile-375px-4col",
+          "width": 375,
+          "height": 800,
+          "styleId": "G:0005"
+        },
+        {
+          "name": "示范 04｜A4 纵向 · 年度报告封面｜画板 216×303 mm｜P-A4-Portrait-210x297mm",
+          "width": 816.378,
+          "height": 1145.197,
+          "styleId": "G:0006"
+        },
+        {
+          "name": "示范 05｜A4 横向 · 对接工作台｜画板 303×216 mm｜P-A4-Landscape-297x210mm",
+          "width": 1145.197,
+          "height": 816.378,
+          "styleId": "G:0007"
+        },
+        {
+          "name": "示范 06｜名片 90×54 · 顾问名片｜画板 94×58 mm｜P-Card-90x54mm",
+          "width": 355.276,
+          "height": 219.213,
+          "styleId": "G:0008"
+        },
+        {
+          "name": "示范 07｜A3 海报 · 城市会员开放日｜画板 303×426 mm｜P-A3-Poster-297x420mm",
+          "width": 1145.197,
+          "height": 1610.079,
+          "styleId": "G:0009"
+        },
+        {
+          "name": "示范 08｜易拉宝 800×2000 · 会员招募｜画板 820×2020 mm｜P-Rollup-800x2000mm",
+          "width": 3099.213,
+          "height": 7634.646,
+          "styleId": "G:0010"
+        }
+      ],
+      "specs": [
+        {
+          "name": "规范页 01 · 网格总览",
+          "width": 1122.52,
+          "height": 793.701,
+          "texts": 104
+        },
+        {
+          "name": "规范页 02 · 印刷网格标注与标志规则",
+          "width": 1122.52,
+          "height": 793.701,
+          "texts": 63
+        },
+        {
+          "name": "规范页 03 · 间距体系与 Figma 映射",
+          "width": 1122.52,
+          "height": 793.701,
+          "texts": 109
+        }
+      ]
+    },
+    "styles": [
+      {
+        "name": "D-Desktop-1440px-12col",
+        "id": "G:0003",
+        "layoutGrids": [
+          {
+            "pattern": "COLUMNS",
+            "alignment": "STRETCH",
+            "count": 12,
+            "gutterSize": 24,
+            "offset": 32,
+            "visible": true,
+            "color": {
+              "r": 0.1843137254901961,
+              "g": 0.43529411764705883,
+              "b": 0.3686274509803922,
+              "a": 0.16
+            }
+          },
+          {
+            "pattern": "ROWS",
+            "alignment": "MIN",
+            "count": 112,
+            "gutterSize": 0,
+            "sectionSize": 8,
+            "offset": 32,
+            "visible": true,
+            "color": {
+              "r": 0.6901960784313725,
+              "g": 0.5372549019607843,
+              "b": 0.40784313725490196,
+              "a": 0.14
+            }
+          }
+        ]
+      },
+      {
+        "name": "D-Tablet-768px-8col",
+        "id": "G:0004",
+        "layoutGrids": [
+          {
+            "pattern": "COLUMNS",
+            "alignment": "STRETCH",
+            "count": 8,
+            "gutterSize": 16,
+            "offset": 24,
+            "visible": true,
+            "color": {
+              "r": 0.1843137254901961,
+              "g": 0.43529411764705883,
+              "b": 0.3686274509803922,
+              "a": 0.16
+            }
+          },
+          {
+            "pattern": "ROWS",
+            "alignment": "MIN",
+            "count": 122,
+            "gutterSize": 0,
+            "sectionSize": 8,
+            "offset": 24,
+            "visible": true,
+            "color": {
+              "r": 0.6901960784313725,
+              "g": 0.5372549019607843,
+              "b": 0.40784313725490196,
+              "a": 0.14
+            }
+          }
+        ]
+      },
+      {
+        "name": "D-Mobile-375px-4col",
+        "id": "G:0005",
+        "layoutGrids": [
+          {
+            "pattern": "COLUMNS",
+            "alignment": "STRETCH",
+            "count": 4,
+            "gutterSize": 16,
+            "offset": 16,
+            "visible": true,
+            "color": {
+              "r": 0.1843137254901961,
+              "g": 0.43529411764705883,
+              "b": 0.3686274509803922,
+              "a": 0.16
+            }
+          },
+          {
+            "pattern": "ROWS",
+            "alignment": "MIN",
+            "count": 96,
+            "gutterSize": 0,
+            "sectionSize": 8,
+            "offset": 16,
+            "visible": true,
+            "color": {
+              "r": 0.6901960784313725,
+              "g": 0.5372549019607843,
+              "b": 0.40784313725490196,
+              "a": 0.14
+            }
+          }
+        ]
+      },
+      {
+        "name": "P-A4-Portrait-210x297mm",
+        "id": "G:0006",
+        "layoutGrids": [
+          {
+            "pattern": "COLUMNS",
+            "alignment": "STRETCH",
+            "count": 6,
+            "gutterSize": 15.11811,
+            "offset": 56.692913,
+            "visible": true,
+            "color": {
+              "r": 0.1843137254901961,
+              "g": 0.43529411764705883,
+              "b": 0.3686274509803922,
+              "a": 0.16
+            }
+          },
+          {
+            "pattern": "ROWS",
+            "alignment": "MIN",
+            "count": 89,
+            "gutterSize": 0,
+            "sectionSize": 11.338583,
+            "offset": 68.031496,
+            "visible": true,
+            "color": {
+              "r": 0.6901960784313725,
+              "g": 0.5372549019607843,
+              "b": 0.40784313725490196,
+              "a": 0.14
+            }
+          }
+        ]
+      },
+      {
+        "name": "P-A4-Landscape-297x210mm",
+        "id": "G:0007",
+        "layoutGrids": [
+          {
+            "pattern": "COLUMNS",
+            "alignment": "STRETCH",
+            "count": 8,
+            "gutterSize": 18.897638,
+            "offset": 68.031496,
+            "visible": true,
+            "color": {
+              "r": 0.1843137254901961,
+              "g": 0.43529411764705883,
+              "b": 0.3686274509803922,
+              "a": 0.16
+            }
+          },
+          {
+            "pattern": "ROWS",
+            "alignment": "MIN",
+            "count": 62,
+            "gutterSize": 0,
+            "sectionSize": 11.338583,
+            "offset": 56.692913,
+            "visible": true,
+            "color": {
+              "r": 0.6901960784313725,
+              "g": 0.5372549019607843,
+              "b": 0.40784313725490196,
+              "a": 0.14
+            }
+          }
+        ]
+      },
+      {
+        "name": "P-Card-90x54mm",
+        "id": "G:0008",
+        "layoutGrids": [
+          {
+            "pattern": "COLUMNS",
+            "alignment": "STRETCH",
+            "count": 4,
+            "gutterSize": 11.338583,
+            "offset": 22.677165,
+            "visible": true,
+            "color": {
+              "r": 0.1843137254901961,
+              "g": 0.43529411764705883,
+              "b": 0.3686274509803922,
+              "a": 0.16
+            }
+          },
+          {
+            "pattern": "ROWS",
+            "alignment": "MIN",
+            "count": 23,
+            "gutterSize": 0,
+            "sectionSize": 7.559055,
+            "offset": 22.677165,
+            "visible": true,
+            "color": {
+              "r": 0.6901960784313725,
+              "g": 0.5372549019607843,
+              "b": 0.40784313725490196,
+              "a": 0.14
+            }
+          }
+        ]
+      },
+      {
+        "name": "P-A3-Poster-297x420mm",
+        "id": "G:0009",
+        "layoutGrids": [
+          {
+            "pattern": "COLUMNS",
+            "alignment": "STRETCH",
+            "count": 6,
+            "gutterSize": 22.677165,
+            "offset": 86.929134,
+            "visible": true,
+            "color": {
+              "r": 0.1843137254901961,
+              "g": 0.43529411764705883,
+              "b": 0.3686274509803922,
+              "a": 0.16
+            }
+          },
+          {
+            "pattern": "ROWS",
+            "alignment": "MIN",
+            "count": 76,
+            "gutterSize": 0,
+            "sectionSize": 18.897638,
+            "offset": 86.929134,
+            "visible": true,
+            "color": {
+              "r": 0.6901960784313725,
+              "g": 0.5372549019607843,
+              "b": 0.40784313725490196,
+              "a": 0.14
+            }
+          }
+        ]
+      },
+      {
+        "name": "P-Rollup-800x2000mm",
+        "id": "G:0010",
+        "layoutGrids": [
+          {
+            "pattern": "COLUMNS",
+            "alignment": "STRETCH",
+            "count": 4,
+            "gutterSize": 75.590551,
+            "offset": 188.976378,
+            "visible": true,
+            "color": {
+              "r": 0.1843137254901961,
+              "g": 0.43529411764705883,
+              "b": 0.3686274509803922,
+              "a": 0.16
+            }
+          },
+          {
+            "pattern": "ROWS",
+            "alignment": "MIN",
+            "count": 190,
+            "gutterSize": 0,
+            "sectionSize": 37.795276,
+            "offset": 264.566929,
+            "visible": true,
+            "color": {
+              "r": 0.6901960784313725,
+              "g": 0.5372549019607843,
+              "b": 0.40784313725490196,
+              "a": 0.14
+            }
+          }
+        ]
+      },
+      {
+        "name": "Unrelated local style",
+        "id": "G:1413",
+        "layoutGrids": []
+      }
+    ],
+    "stats": {
+      "createPage": 1,
+      "createGridStyle": 8,
+      "createText": 1104,
+      "createRectangle": 224,
+      "createFrame": 44,
+      "createNodeFromSvg": 32,
+      "loadFontAsync": 8,
+      "scrollAndZoom": 4
+    },
+    "fonts": "Noto Sans SC"
+  },
+  "checks": [
+    {
+      "group": "manifest",
+      "name": "name_id_api_main",
+      "pass": true,
+      "detail": "ClawHunt 2726 · 版式网格规范生成器 / clawhunt-2726-layout-grid-builder / api 1.0.0 / main code.js"
+    },
+    {
+      "group": "manifest",
+      "name": "editor_figma_only",
+      "pass": true,
+      "detail": "[\"figma\"]"
+    },
+    {
+      "group": "manifest",
+      "name": "dynamic_page_declared",
+      "pass": true,
+      "detail": "dynamic-page"
+    },
+    {
+      "group": "manifest",
+      "name": "no_network_declared",
+      "pass": true,
+      "detail": "{\"allowedDomains\":[\"none\"]}"
+    },
+    {
+      "group": "manifest",
+      "name": "code_entry_exists_and_self_contained",
+      "pass": true,
+      "detail": "197164 bytes, no require()/fetch()"
+    },
+    {
+      "group": "manifest",
+      "name": "async_grid_api_used",
+      "pass": true,
+      "detail": "dynamic-page async API names present in generated script"
+    },
+    {
+      "group": "manifest",
+      "name": "real_data_embedded_only_once",
+      "pass": true,
+      "detail": "generated payload marker"
+    },
+    {
+      "group": "model",
+      "name": "schema_order_page",
+      "pass": true,
+      "detail": "clawhunt-2726-figma-plugin/1 / 08 版式网格"
+    },
+    {
+      "group": "model",
+      "name": "eight_style_names_exact_json_order",
+      "pass": true,
+      "detail": "D-Desktop-1440px-12col | D-Tablet-768px-8col | D-Mobile-375px-4col | P-A4-Portrait-210x297mm | P-A4-Landscape-297x210mm | P-Card-90x54mm | P-A3-Poster-297x420mm | P-Rollup-800x2000mm"
+    },
+    {
+      "group": "model",
+      "name": "three_digital_five_print",
+      "pass": true,
+      "detail": "3 digital + 5 print"
+    },
+    {
+      "group": "model",
+      "name": "eight_layouts_match_placements",
+      "pass": true,
+      "detail": "layout-01-desktop-1440 | layout-02-tablet-768 | layout-03-mobile-375 | layout-04-a4-portrait | layout-05-a4-landscape | layout-06-card-90x54 | layout-07-a3-poster | layout-08-rollup-800x2000"
+    },
+    {
+      "group": "model",
+      "name": "eight_spacing_rows_exact_csv",
+      "pass": true,
+      "detail": "space-4=4 space-8=8 space-12=12 space-16=16 space-24=24 space-32=32 space-48=48 space-64=64"
+    },
+    {
+      "group": "model",
+      "name": "px_per_mm_96dpi",
+      "pass": true,
+      "detail": "3.7795275590551185 / label 3.779527559"
+    },
+    {
+      "group": "model",
+      "name": "three_spec_frame_names",
+      "pass": true,
+      "detail": "规范页 01 · 网格总览 | 规范页 02 · 印刷网格标注与标志规则 | 规范页 03 · 间距体系与 Figma 映射"
+    },
+    {
+      "group": "model",
+      "name": "spec_frames_a4_landscape_px",
+      "pass": true,
+      "detail": "1122.52 × 793.701 px"
+    },
+    {
+      "group": "model-params",
+      "name": "columns:D-Desktop-1440px-12col",
+      "pass": true,
+      "detail": "12 columns"
+    },
+    {
+      "group": "model-params",
+      "name": "gutter:D-Desktop-1440px-12col",
+      "pass": true,
+      "detail": "source 24 px → 24 px"
+    },
+    {
+      "group": "model-params",
+      "name": "baseline_rows:D-Desktop-1440px-12col",
+      "pass": true,
+      "detail": "baseline 8 px → 8 px; 112 rows"
+    },
+    {
+      "group": "model-params",
+      "name": "margins_and_offsets:D-Desktop-1440px-12col",
+      "pass": true,
+      "detail": "offset 32, 32 px from bleed+margin"
+    },
+    {
+      "group": "model-params",
+      "name": "canvas_px:D-Desktop-1440px-12col",
+      "pass": true,
+      "detail": "1440 px wide → 1440 × 960 px"
+    },
+    {
+      "group": "model-params",
+      "name": "trim_bleed_safe:D-Desktop-1440px-12col",
+      "pass": true,
+      "detail": "digital, no bleed/safe; source margins {\"top\":32,\"right\":32,\"bottom\":32,\"left\":32}"
+    },
+    {
+      "group": "model-params",
+      "name": "column_width:D-Desktop-1440px-12col",
+      "pass": true,
+      "detail": "content 1376×896 px, column width 92.667 px"
+    },
+    {
+      "group": "model-params",
+      "name": "columns:D-Tablet-768px-8col",
+      "pass": true,
+      "detail": "8 columns"
+    },
+    {
+      "group": "model-params",
+      "name": "gutter:D-Tablet-768px-8col",
+      "pass": true,
+      "detail": "source 16 px → 16 px"
+    },
+    {
+      "group": "model-params",
+      "name": "baseline_rows:D-Tablet-768px-8col",
+      "pass": true,
+      "detail": "baseline 8 px → 8 px; 122 rows"
+    },
+    {
+      "group": "model-params",
+      "name": "margins_and_offsets:D-Tablet-768px-8col",
+      "pass": true,
+      "detail": "offset 24, 24 px from bleed+margin"
+    },
+    {
+      "group": "model-params",
+      "name": "canvas_px:D-Tablet-768px-8col",
+      "pass": true,
+      "detail": "768 px wide → 768 × 1024 px"
+    },
+    {
+      "group": "model-params",
+      "name": "trim_bleed_safe:D-Tablet-768px-8col",
+      "pass": true,
+      "detail": "digital, no bleed/safe; source margins {\"top\":24,\"right\":24,\"bottom\":24,\"left\":24}"
+    },
+    {
+      "group": "model-params",
+      "name": "column_width:D-Tablet-768px-8col",
+      "pass": true,
+      "detail": "content 720×976 px, column width 76 px"
+    },
+    {
+      "group": "model-params",
+      "name": "columns:D-Mobile-375px-4col",
+      "pass": true,
+      "detail": "4 columns"
+    },
+    {
+      "group": "model-params",
+      "name": "gutter:D-Mobile-375px-4col",
+      "pass": true,
+      "detail": "source 16 px → 16 px"
+    },
+    {
+      "group": "model-params",
+      "name": "baseline_rows:D-Mobile-375px-4col",
+      "pass": true,
+      "detail": "baseline 8 px → 8 px; 96 rows"
+    },
+    {
+      "group": "model-params",
+      "name": "margins_and_offsets:D-Mobile-375px-4col",
+      "pass": true,
+      "detail": "offset 16, 16 px from bleed+margin"
+    },
+    {
+      "group": "model-params",
+      "name": "canvas_px:D-Mobile-375px-4col",
+      "pass": true,
+      "detail": "375 px wide → 375 × 800 px"
+    },
+    {
+      "group": "model-params",
+      "name": "trim_bleed_safe:D-Mobile-375px-4col",
+      "pass": true,
+      "detail": "digital, no bleed/safe; source margins {\"top\":16,\"right\":16,\"bottom\":16,\"left\":16}"
+    },
+    {
+      "group": "model-params",
+      "name": "column_width:D-Mobile-375px-4col",
+      "pass": true,
+      "detail": "content 343×768 px, column width 73.75 px"
+    },
+    {
+      "group": "model-params",
+      "name": "columns:P-A4-Portrait-210x297mm",
+      "pass": true,
+      "detail": "6 columns"
+    },
+    {
+      "group": "model-params",
+      "name": "gutter:P-A4-Portrait-210x297mm",
+      "pass": true,
+      "detail": "source 4 mm → 15.11811 px"
+    },
+    {
+      "group": "model-params",
+      "name": "baseline_rows:P-A4-Portrait-210x297mm",
+      "pass": true,
+      "detail": "baseline 3 mm → 11.338583 px; 89 rows"
+    },
+    {
+      "group": "model-params",
+      "name": "margins_and_offsets:P-A4-Portrait-210x297mm",
+      "pass": true,
+      "detail": "offset 56.692913, 68.031496 px from bleed+margin"
+    },
+    {
+      "group": "model-params",
+      "name": "canvas_px:P-A4-Portrait-210x297mm",
+      "pass": true,
+      "detail": "216 mm wide → 816.378 × 1145.197 px at 96 dpi"
+    },
+    {
+      "group": "model-params",
+      "name": "trim_bleed_safe:P-A4-Portrait-210x297mm",
+      "pass": true,
+      "detail": "trim 210×297 mm, bleed 3 mm, safe 5 mm"
+    },
+    {
+      "group": "model-params",
+      "name": "column_width:P-A4-Portrait-210x297mm",
+      "pass": true,
+      "detail": "content 186×267 mm, column width 104.567 px"
+    },
+    {
+      "group": "model-params",
+      "name": "columns:P-A4-Landscape-297x210mm",
+      "pass": true,
+      "detail": "8 columns"
+    },
+    {
+      "group": "model-params",
+      "name": "gutter:P-A4-Landscape-297x210mm",
+      "pass": true,
+      "detail": "source 5 mm → 18.897638 px"
+    },
+    {
+      "group": "model-params",
+      "name": "baseline_rows:P-A4-Landscape-297x210mm",
+      "pass": true,
+      "detail": "baseline 3 mm → 11.338583 px; 62 rows"
+    },
+    {
+      "group": "model-params",
+      "name": "margins_and_offsets:P-A4-Landscape-297x210mm",
+      "pass": true,
+      "detail": "offset 68.031496, 56.692913 px from bleed+margin"
+    },
+    {
+      "group": "model-params",
+      "name": "canvas_px:P-A4-Landscape-297x210mm",
+      "pass": true,
+      "detail": "303 mm wide → 1145.197 × 816.378 px at 96 dpi"
+    },
+    {
+      "group": "model-params",
+      "name": "trim_bleed_safe:P-A4-Landscape-297x210mm",
+      "pass": true,
+      "detail": "trim 297×210 mm, bleed 3 mm, safe 5 mm"
+    },
+    {
+      "group": "model-params",
+      "name": "column_width:P-A4-Landscape-297x210mm",
+      "pass": true,
+      "detail": "content 267×186 mm, column width 109.606 px"
+    },
+    {
+      "group": "model-params",
+      "name": "columns:P-Card-90x54mm",
+      "pass": true,
+      "detail": "4 columns"
+    },
+    {
+      "group": "model-params",
+      "name": "gutter:P-Card-90x54mm",
+      "pass": true,
+      "detail": "source 3 mm → 11.338583 px"
+    },
+    {
+      "group": "model-params",
+      "name": "baseline_rows:P-Card-90x54mm",
+      "pass": true,
+      "detail": "baseline 2 mm → 7.559055 px; 23 rows"
+    },
+    {
+      "group": "model-params",
+      "name": "margins_and_offsets:P-Card-90x54mm",
+      "pass": true,
+      "detail": "offset 22.677165, 22.677165 px from bleed+margin"
+    },
+    {
+      "group": "model-params",
+      "name": "canvas_px:P-Card-90x54mm",
+      "pass": true,
+      "detail": "94 mm wide → 355.276 × 219.213 px at 96 dpi"
+    },
+    {
+      "group": "model-params",
+      "name": "trim_bleed_safe:P-Card-90x54mm",
+      "pass": true,
+      "detail": "trim 90×54 mm, bleed 2 mm, safe 4 mm"
+    },
+    {
+      "group": "model-params",
+      "name": "column_width:P-Card-90x54mm",
+      "pass": true,
+      "detail": "content 82×46 mm, column width 68.976 px"
+    },
+    {
+      "group": "model-params",
+      "name": "columns:P-A3-Poster-297x420mm",
+      "pass": true,
+      "detail": "6 columns"
+    },
+    {
+      "group": "model-params",
+      "name": "gutter:P-A3-Poster-297x420mm",
+      "pass": true,
+      "detail": "source 6 mm → 22.677165 px"
+    },
+    {
+      "group": "model-params",
+      "name": "baseline_rows:P-A3-Poster-297x420mm",
+      "pass": true,
+      "detail": "baseline 5 mm → 18.897638 px; 76 rows"
+    },
+    {
+      "group": "model-params",
+      "name": "margins_and_offsets:P-A3-Poster-297x420mm",
+      "pass": true,
+      "detail": "offset 86.929134, 86.929134 px from bleed+margin"
+    },
+    {
+      "group": "model-params",
+      "name": "canvas_px:P-A3-Poster-297x420mm",
+      "pass": true,
+      "detail": "303 mm wide → 1145.197 × 1610.079 px at 96 dpi"
+    },
+    {
+      "group": "model-params",
+      "name": "trim_bleed_safe:P-A3-Poster-297x420mm",
+      "pass": true,
+      "detail": "trim 297×420 mm, bleed 3 mm, safe 10 mm"
+    },
+    {
+      "group": "model-params",
+      "name": "column_width:P-A3-Poster-297x420mm",
+      "pass": true,
+      "detail": "content 257×380 mm, column width 142.992 px"
+    },
+    {
+      "group": "model-params",
+      "name": "columns:P-Rollup-800x2000mm",
+      "pass": true,
+      "detail": "4 columns"
+    },
+    {
+      "group": "model-params",
+      "name": "gutter:P-Rollup-800x2000mm",
+      "pass": true,
+      "detail": "source 20 mm → 75.590551 px"
+    },
+    {
+      "group": "model-params",
+      "name": "baseline_rows:P-Rollup-800x2000mm",
+      "pass": true,
+      "detail": "baseline 10 mm → 37.795276 px; 190 rows"
+    },
+    {
+      "group": "model-params",
+      "name": "margins_and_offsets:P-Rollup-800x2000mm",
+      "pass": true,
+      "detail": "offset 188.976378, 264.566929 px from bleed+margin"
+    },
+    {
+      "group": "model-params",
+      "name": "canvas_px:P-Rollup-800x2000mm",
+      "pass": true,
+      "detail": "820 mm wide → 3099.213 × 7634.646 px at 96 dpi"
+    },
+    {
+      "group": "model-params",
+      "name": "trim_bleed_safe:P-Rollup-800x2000mm",
+      "pass": true,
+      "detail": "trim 800×2000 mm, bleed 10 mm, safe 50 mm"
+    },
+    {
+      "group": "model-params",
+      "name": "column_width:P-Rollup-800x2000mm",
+      "pass": true,
+      "detail": "content 720×1900 mm, column width 623.622 px"
+    },
+    {
+      "group": "runtime",
+      "name": "run_returned_report",
+      "pass": true,
+      "detail": "report 8 styles / 8 demos / 3 spec frames"
+    },
+    {
+      "group": "runtime",
+      "name": "cjk_font_loaded",
+      "pass": true,
+      "detail": "Noto Sans SC; CJK font loaded: Noto Sans SC / Regular (bold: Bold)"
+    },
+    {
+      "group": "runtime",
+      "name": "blank_file_starts_one_page_created_exact",
+      "pass": true,
+      "detail": "Page 1 | 08 版式网格"
+    },
+    {
+      "group": "runtime",
+      "name": "page_set_current",
+      "pass": true,
+      "detail": "08 版式网格 (PAGE:0002)"
+    },
+    {
+      "group": "runtime",
+      "name": "exactly_eight_local_grid_styles_created",
+      "pass": true,
+      "detail": "created=8, local=8"
+    },
+    {
+      "group": "runtime",
+      "name": "style_names_exact_json_order",
+      "pass": true,
+      "detail": "D-Desktop-1440px-12col | D-Tablet-768px-8col | D-Mobile-375px-4col | P-A4-Portrait-210x297mm | P-A4-Landscape-297x210mm | P-Card-90x54mm | P-A3-Poster-297x420mm | P-Rollup-800x2000mm"
+    },
+    {
+      "group": "runtime",
+      "name": "exactly_three_spec_and_eight_demo_frames",
+      "pass": true,
+      "detail": "children=11; spec=3; demo=8; other=0"
+    },
+    {
+      "group": "runtime",
+      "name": "spec_frame_names_widths_positions",
+      "pass": true,
+      "detail": "规范页 01 · 网格总览 | 规范页 02 · 印刷网格标注与标志规则 | 规范页 03 · 间距体系与 Figma 映射"
+    },
+    {
+      "group": "style-bind",
+      "name": "two_grids_columns_rows:D-Desktop-1440px-12col",
+      "pass": true,
+      "detail": "patterns=COLUMNS,ROWS"
+    },
+    {
+      "group": "style-bind",
+      "name": "columns_actual:D-Desktop-1440px-12col",
+      "pass": true,
+      "detail": "count 12, gutter 24, offset 32"
+    },
+    {
+      "group": "style-bind",
+      "name": "rows_actual:D-Desktop-1440px-12col",
+      "pass": true,
+      "detail": "count 112, sectionSize 8, offset 32"
+    },
+    {
+      "group": "style-bind",
+      "name": "rgba_colors_valid:D-Desktop-1440px-12col",
+      "pass": true,
+      "detail": "columns {\"r\":0.1843137254901961,\"g\":0.43529411764705883,\"b\":0.3686274509803922,\"a\":0.16} / rows {\"r\":0.6901960784313725,\"g\":0.5372549019607843,\"b\":0.40784313725490196,\"a\":0.14}"
+    },
+    {
+      "group": "style-bind",
+      "name": "two_grids_columns_rows:D-Tablet-768px-8col",
+      "pass": true,
+      "detail": "patterns=COLUMNS,ROWS"
+    },
+    {
+      "group": "style-bind",
+      "name": "columns_actual:D-Tablet-768px-8col",
+      "pass": true,
+      "detail": "count 8, gutter 16, offset 24"
+    },
+    {
+      "group": "style-bind",
+      "name": "rows_actual:D-Tablet-768px-8col",
+      "pass": true,
+      "detail": "count 122, sectionSize 8, offset 24"
+    },
+    {
+      "group": "style-bind",
+      "name": "rgba_colors_valid:D-Tablet-768px-8col",
+      "pass": true,
+      "detail": "columns {\"r\":0.1843137254901961,\"g\":0.43529411764705883,\"b\":0.3686274509803922,\"a\":0.16} / rows {\"r\":0.6901960784313725,\"g\":0.5372549019607843,\"b\":0.40784313725490196,\"a\":0.14}"
+    },
+    {
+      "group": "style-bind",
+      "name": "two_grids_columns_rows:D-Mobile-375px-4col",
+      "pass": true,
+      "detail": "patterns=COLUMNS,ROWS"
+    },
+    {
+      "group": "style-bind",
+      "name": "columns_actual:D-Mobile-375px-4col",
+      "pass": true,
+      "detail": "count 4, gutter 16, offset 16"
+    },
+    {
+      "group": "style-bind",
+      "name": "rows_actual:D-Mobile-375px-4col",
+      "pass": true,
+      "detail": "count 96, sectionSize 8, offset 16"
+    },
+    {
+      "group": "style-bind",
+      "name": "rgba_colors_valid:D-Mobile-375px-4col",
+      "pass": true,
+      "detail": "columns {\"r\":0.1843137254901961,\"g\":0.43529411764705883,\"b\":0.3686274509803922,\"a\":0.16} / rows {\"r\":0.6901960784313725,\"g\":0.5372549019607843,\"b\":0.40784313725490196,\"a\":0.14}"
+    },
+    {
+      "group": "style-bind",
+      "name": "two_grids_columns_rows:P-A4-Portrait-210x297mm",
+      "pass": true,
+      "detail": "patterns=COLUMNS,ROWS"
+    },
+    {
+      "group": "style-bind",
+      "name": "columns_actual:P-A4-Portrait-210x297mm",
+      "pass": true,
+      "detail": "count 6, gutter 15.11811, offset 56.692913 (from 4 mm gutter, bleed+left margin)"
+    },
+    {
+      "group": "style-bind",
+      "name": "rows_actual:P-A4-Portrait-210x297mm",
+      "pass": true,
+      "detail": "count 89, sectionSize 11.338583, offset 68.031496 (from 3 mm baseline, bleed+top margin)"
+    },
+    {
+      "group": "style-bind",
+      "name": "rgba_colors_valid:P-A4-Portrait-210x297mm",
+      "pass": true,
+      "detail": "columns {\"r\":0.1843137254901961,\"g\":0.43529411764705883,\"b\":0.3686274509803922,\"a\":0.16} / rows {\"r\":0.6901960784313725,\"g\":0.5372549019607843,\"b\":0.40784313725490196,\"a\":0.14}"
+    },
+    {
+      "group": "style-bind",
+      "name": "two_grids_columns_rows:P-A4-Landscape-297x210mm",
+      "pass": true,
+      "detail": "patterns=COLUMNS,ROWS"
+    },
+    {
+      "group": "style-bind",
+      "name": "columns_actual:P-A4-Landscape-297x210mm",
+      "pass": true,
+      "detail": "count 8, gutter 18.897638, offset 68.031496 (from 5 mm gutter, bleed+left margin)"
+    },
+    {
+      "group": "style-bind",
+      "name": "rows_actual:P-A4-Landscape-297x210mm",
+      "pass": true,
+      "detail": "count 62, sectionSize 11.338583, offset 56.692913 (from 3 mm baseline, bleed+top margin)"
+    },
+    {
+      "group": "style-bind",
+      "name": "rgba_colors_valid:P-A4-Landscape-297x210mm",
+      "pass": true,
+      "detail": "columns {\"r\":0.1843137254901961,\"g\":0.43529411764705883,\"b\":0.3686274509803922,\"a\":0.16} / rows {\"r\":0.6901960784313725,\"g\":0.5372549019607843,\"b\":0.40784313725490196,\"a\":0.14}"
+    },
+    {
+      "group": "style-bind",
+      "name": "two_grids_columns_rows:P-Card-90x54mm",
+      "pass": true,
+      "detail": "patterns=COLUMNS,ROWS"
+    },
+    {
+      "group": "style-bind",
+      "name": "columns_actual:P-Card-90x54mm",
+      "pass": true,
+      "detail": "count 4, gutter 11.338583, offset 22.677165 (from 3 mm gutter, bleed+left margin)"
+    },
+    {
+      "group": "style-bind",
+      "name": "rows_actual:P-Card-90x54mm",
+      "pass": true,
+      "detail": "count 23, sectionSize 7.559055, offset 22.677165 (from 2 mm baseline, bleed+top margin)"
+    },
+    {
+      "group": "style-bind",
+      "name": "rgba_colors_valid:P-Card-90x54mm",
+      "pass": true,
+      "detail": "columns {\"r\":0.1843137254901961,\"g\":0.43529411764705883,\"b\":0.3686274509803922,\"a\":0.16} / rows {\"r\":0.6901960784313725,\"g\":0.5372549019607843,\"b\":0.40784313725490196,\"a\":0.14}"
+    },
+    {
+      "group": "style-bind",
+      "name": "two_grids_columns_rows:P-A3-Poster-297x420mm",
+      "pass": true,
+      "detail": "patterns=COLUMNS,ROWS"
+    },
+    {
+      "group": "style-bind",
+      "name": "columns_actual:P-A3-Poster-297x420mm",
+      "pass": true,
+      "detail": "count 6, gutter 22.677165, offset 86.929134 (from 6 mm gutter, bleed+left margin)"
+    },
+    {
+      "group": "style-bind",
+      "name": "rows_actual:P-A3-Poster-297x420mm",
+      "pass": true,
+      "detail": "count 76, sectionSize 18.897638, offset 86.929134 (from 5 mm baseline, bleed+top margin)"
+    },
+    {
+      "group": "style-bind",
+      "name": "rgba_colors_valid:P-A3-Poster-297x420mm",
+      "pass": true,
+      "detail": "columns {\"r\":0.1843137254901961,\"g\":0.43529411764705883,\"b\":0.3686274509803922,\"a\":0.16} / rows {\"r\":0.6901960784313725,\"g\":0.5372549019607843,\"b\":0.40784313725490196,\"a\":0.14}"
+    },
+    {
+      "group": "style-bind",
+      "name": "two_grids_columns_rows:P-Rollup-800x2000mm",
+      "pass": true,
+      "detail": "patterns=COLUMNS,ROWS"
+    },
+    {
+      "group": "style-bind",
+      "name": "columns_actual:P-Rollup-800x2000mm",
+      "pass": true,
+      "detail": "count 4, gutter 75.590551, offset 188.976378 (from 20 mm gutter, bleed+left margin)"
+    },
+    {
+      "group": "style-bind",
+      "name": "rows_actual:P-Rollup-800x2000mm",
+      "pass": true,
+      "detail": "count 190, sectionSize 37.795276, offset 264.566929 (from 10 mm baseline, bleed+top margin)"
+    },
+    {
+      "group": "style-bind",
+      "name": "rgba_colors_valid:P-Rollup-800x2000mm",
+      "pass": true,
+      "detail": "columns {\"r\":0.1843137254901961,\"g\":0.43529411764705883,\"b\":0.3686274509803922,\"a\":0.16} / rows {\"r\":0.6901960784313725,\"g\":0.5372549019607843,\"b\":0.40784313725490196,\"a\":0.14}"
+    },
+    {
+      "group": "demo",
+      "name": "name_has_chinese_type_size_style:layout-01-desktop-1440",
+      "pass": true,
+      "detail": "示范 01｜Desktop 1440 · 会员网络首页｜1440×960 px｜D-Desktop-1440px-12col"
+    },
+    {
+      "group": "demo",
+      "name": "frame_size_and_position:layout-01-desktop-1440",
+      "pass": true,
+      "detail": "1440 × 960 px at (0, 1100)"
+    },
+    {
+      "group": "demo",
+      "name": "bound_to_its_style:layout-01-desktop-1440",
+      "pass": true,
+      "detail": "D-Desktop-1440px-12col → G:0003"
+    },
+    {
+      "group": "demo",
+      "name": "svg_child_scaled_to_frame:layout-01-desktop-1440",
+      "pass": true,
+      "detail": "raw 1440×960 → 1440×960 via rescale(not needed)"
+    },
+    {
+      "group": "demo",
+      "name": "svg_text_and_cjk_override:layout-01-desktop-1440",
+      "pass": true,
+      "detail": "18 TEXT nodes, family now Noto Sans SC; layout-01-desktop-1440: overridden TEXT nodes = 18"
+    },
+    {
+      "group": "demo",
+      "name": "name_has_chinese_type_size_style:layout-02-tablet-768",
+      "pass": true,
+      "detail": "示范 02｜Tablet 768 · 会员资料室｜768×1024 px｜D-Tablet-768px-8col"
+    },
+    {
+      "group": "demo",
+      "name": "frame_size_and_position:layout-02-tablet-768",
+      "pass": true,
+      "detail": "768 × 1024 px at (1540, 1100)"
+    },
+    {
+      "group": "demo",
+      "name": "bound_to_its_style:layout-02-tablet-768",
+      "pass": true,
+      "detail": "D-Tablet-768px-8col → G:0004"
+    },
+    {
+      "group": "demo",
+      "name": "svg_child_scaled_to_frame:layout-02-tablet-768",
+      "pass": true,
+      "detail": "raw 768×1024 → 768×1024 via rescale(not needed)"
+    },
+    {
+      "group": "demo",
+      "name": "svg_text_and_cjk_override:layout-02-tablet-768",
+      "pass": true,
+      "detail": "15 TEXT nodes, family now Noto Sans SC; layout-02-tablet-768: overridden TEXT nodes = 15"
+    },
+    {
+      "group": "demo",
+      "name": "name_has_chinese_type_size_style:layout-03-mobile-375",
+      "pass": true,
+      "detail": "示范 03｜Mobile 375 · 会员端首页｜375×800 px｜D-Mobile-375px-4col"
+    },
+    {
+      "group": "demo",
+      "name": "frame_size_and_position:layout-03-mobile-375",
+      "pass": true,
+      "detail": "375 × 800 px at (2408, 1100)"
+    },
+    {
+      "group": "demo",
+      "name": "bound_to_its_style:layout-03-mobile-375",
+      "pass": true,
+      "detail": "D-Mobile-375px-4col → G:0005"
+    },
+    {
+      "group": "demo",
+      "name": "svg_child_scaled_to_frame:layout-03-mobile-375",
+      "pass": true,
+      "detail": "raw 375×800 → 375×800 via rescale(not needed)"
+    },
+    {
+      "group": "demo",
+      "name": "svg_text_and_cjk_override:layout-03-mobile-375",
+      "pass": true,
+      "detail": "15 TEXT nodes, family now Noto Sans SC; layout-03-mobile-375: overridden TEXT nodes = 15"
+    },
+    {
+      "group": "demo",
+      "name": "name_has_chinese_type_size_style:layout-04-a4-portrait",
+      "pass": true,
+      "detail": "示范 04｜A4 纵向 · 年度报告封面｜画板 216×303 mm｜P-A4-Portrait-210x297mm"
+    },
+    {
+      "group": "demo",
+      "name": "frame_size_and_position:layout-04-a4-portrait",
+      "pass": true,
+      "detail": "816.378 × 1145.197 px at (2883, 1100)"
+    },
+    {
+      "group": "demo",
+      "name": "bound_to_its_style:layout-04-a4-portrait",
+      "pass": true,
+      "detail": "P-A4-Portrait-210x297mm → G:0006"
+    },
+    {
+      "group": "demo",
+      "name": "svg_child_scaled_to_frame:layout-04-a4-portrait",
+      "pass": true,
+      "detail": "raw 216×303 → 816.378×1145.197 via rescale(3.779528)"
+    },
+    {
+      "group": "demo",
+      "name": "svg_text_and_cjk_override:layout-04-a4-portrait",
+      "pass": true,
+      "detail": "16 TEXT nodes, family now Noto Sans SC; layout-04-a4-portrait: overridden TEXT nodes = 16"
+    },
+    {
+      "group": "demo",
+      "name": "name_has_chinese_type_size_style:layout-05-a4-landscape",
+      "pass": true,
+      "detail": "示范 05｜A4 横向 · 对接工作台｜画板 303×216 mm｜P-A4-Landscape-297x210mm"
+    },
+    {
+      "group": "demo",
+      "name": "frame_size_and_position:layout-05-a4-landscape",
+      "pass": true,
+      "detail": "1145.197 × 816.378 px at (0, 2400)"
+    },
+    {
+      "group": "demo",
+      "name": "bound_to_its_style:layout-05-a4-landscape",
+      "pass": true,
+      "detail": "P-A4-Landscape-297x210mm → G:0007"
+    },
+    {
+      "group": "demo",
+      "name": "svg_child_scaled_to_frame:layout-05-a4-landscape",
+      "pass": true,
+      "detail": "raw 303×216 → 1145.197×816.378 via rescale(3.779528)"
+    },
+    {
+      "group": "demo",
+      "name": "svg_text_and_cjk_override:layout-05-a4-landscape",
+      "pass": true,
+      "detail": "14 TEXT nodes, family now Noto Sans SC; layout-05-a4-landscape: overridden TEXT nodes = 14"
+    },
+    {
+      "group": "demo",
+      "name": "name_has_chinese_type_size_style:layout-06-card-90x54",
+      "pass": true,
+      "detail": "示范 06｜名片 90×54 · 顾问名片｜画板 94×58 mm｜P-Card-90x54mm"
+    },
+    {
+      "group": "demo",
+      "name": "frame_size_and_position:layout-06-card-90x54",
+      "pass": true,
+      "detail": "355.276 × 219.213 px at (1265, 2400)"
+    },
+    {
+      "group": "demo",
+      "name": "bound_to_its_style:layout-06-card-90x54",
+      "pass": true,
+      "detail": "P-Card-90x54mm → G:0008"
+    },
+    {
+      "group": "demo",
+      "name": "svg_child_scaled_to_frame:layout-06-card-90x54",
+      "pass": true,
+      "detail": "raw 94×58 → 355.276×219.213 via rescale(3.779532)"
+    },
+    {
+      "group": "demo",
+      "name": "svg_text_and_cjk_override:layout-06-card-90x54",
+      "pass": true,
+      "detail": "10 TEXT nodes, family now Noto Sans SC; layout-06-card-90x54: overridden TEXT nodes = 10"
+    },
+    {
+      "group": "demo",
+      "name": "name_has_chinese_type_size_style:layout-07-a3-poster",
+      "pass": true,
+      "detail": "示范 07｜A3 海报 · 城市会员开放日｜画板 303×426 mm｜P-A3-Poster-297x420mm"
+    },
+    {
+      "group": "demo",
+      "name": "frame_size_and_position:layout-07-a3-poster",
+      "pass": true,
+      "detail": "1145.197 × 1610.079 px at (1720, 2400)"
+    },
+    {
+      "group": "demo",
+      "name": "bound_to_its_style:layout-07-a3-poster",
+      "pass": true,
+      "detail": "P-A3-Poster-297x420mm → G:0009"
+    },
+    {
+      "group": "demo",
+      "name": "svg_child_scaled_to_frame:layout-07-a3-poster",
+      "pass": true,
+      "detail": "raw 303×426 → 1145.197×1610.079 via rescale(3.779528)"
+    },
+    {
+      "group": "demo",
+      "name": "svg_text_and_cjk_override:layout-07-a3-poster",
+      "pass": true,
+      "detail": "14 TEXT nodes, family now Noto Sans SC; layout-07-a3-poster: overridden TEXT nodes = 14"
+    },
+    {
+      "group": "demo",
+      "name": "name_has_chinese_type_size_style:layout-08-rollup-800x2000",
+      "pass": true,
+      "detail": "示范 08｜易拉宝 800×2000 · 会员招募｜画板 820×2020 mm｜P-Rollup-800x2000mm"
+    },
+    {
+      "group": "demo",
+      "name": "frame_size_and_position:layout-08-rollup-800x2000",
+      "pass": true,
+      "detail": "3099.213 × 7634.646 px at (2980, 2400)"
+    },
+    {
+      "group": "demo",
+      "name": "bound_to_its_style:layout-08-rollup-800x2000",
+      "pass": true,
+      "detail": "P-Rollup-800x2000mm → G:0010"
+    },
+    {
+      "group": "demo",
+      "name": "svg_child_scaled_to_frame:layout-08-rollup-800x2000",
+      "pass": true,
+      "detail": "raw 820×2020 → 3099.213×7634.646 via rescale(3.779528)"
+    },
+    {
+      "group": "demo",
+      "name": "svg_text_and_cjk_override:layout-08-rollup-800x2000",
+      "pass": true,
+      "detail": "14 TEXT nodes, family now Noto Sans SC; layout-08-rollup-800x2000: overridden TEXT nodes = 14"
+    },
+    {
+      "group": "spec",
+      "name": "three_native_text_spec_frames",
+      "pass": true,
+      "detail": "规范页 01 · 网格总览:1122.52×793.7@0,0 | 规范页 02 · 印刷网格标注与标志规则:1122.52×793.7@1220,0 | 规范页 03 · 间距体系与 Figma 映射:1122.52×793.7@2440,0"
+    },
+    {
+      "group": "spec",
+      "name": "each_spec_has_chinese_text",
+      "pass": true,
+      "detail": "spec1 Chinese chars=213; spec2 Chinese chars=386; spec3 Chinese chars=366"
+    },
+    {
+      "group": "spec",
+      "name": "spec_text_uses_loaded_cjk_font",
+      "pass": true,
+      "detail": "all native TEXT uses loaded Noto Sans SC styles"
+    },
+    {
+      "group": "spec",
+      "name": "includes_title_sections_and_units",
+      "pass": true,
+      "detail": "required headings, formulas and API notes present"
+    },
+    {
+      "group": "spec",
+      "name": "lists_all_eight_style_names",
+      "pass": true,
+      "detail": "D-Desktop-1440px-12col | D-Tablet-768px-8col | D-Mobile-375px-4col | P-A4-Portrait-210x297mm | P-A4-Landscape-297x210mm | P-Card-90x54mm | P-A3-Poster-297x420mm | P-Rollup-800x2000mm"
+    },
+    {
+      "group": "spec",
+      "name": "no_undefined_or_nan_and_digital_canvas_px_present",
+      "pass": true,
+      "detail": "D-Desktop-1440px-12col → 1440 × 960 px; D-Tablet-768px-8col → 768 × 1024 px; D-Mobile-375px-4col → 375 × 800 px"
+    },
+    {
+      "group": "spec",
+      "name": "lists_all_eight_spacing_tokens",
+      "pass": true,
+      "detail": "space-4 space-8 space-12 space-16 space-24 space-32 space-48 space-64"
+    },
+    {
+      "group": "spec",
+      "name": "lists_print_bleed_safe_type_area_mm",
+      "pass": true,
+      "detail": "five print rows carry trim, bleed, safe, margins and content mm values"
+    },
+    {
+      "group": "spec",
+      "name": "lists_logo_rules_and_baseline_rows",
+      "pass": true,
+      "detail": "5 print logo rules and baseline row counts present"
+    },
+    {
+      "group": "spec",
+      "name": "native_structure_rules_and_text",
+      "pass": true,
+      "detail": "text=104, text=63, text=109"
+    },
+    {
+      "group": "spec",
+      "name": "no_real_brand_or_person_injected_by_plugin",
+      "pass": true,
+      "detail": "only NEXUS SPACE fictional demo copy and brand-spec wording"
+    },
+    {
+      "group": "rerun",
+      "name": "same_page_id_reused",
+      "pass": true,
+      "detail": "08 版式网格 PAGE:0002; createPage calls stayed 1"
+    },
+    {
+      "group": "rerun",
+      "name": "same_eight_styles_reused_not_created",
+      "pass": true,
+      "detail": "createGridStyle calls stayed 8; IDs G:0003,G:0004,G:0005,G:0006,G:0007,G:0008,G:0009,G:0010"
+    },
+    {
+      "group": "rerun",
+      "name": "no_duplicate_page_styles_or_frames",
+      "pass": true,
+      "detail": "pages=1; styles=8; children=11"
+    },
+    {
+      "group": "rerun",
+      "name": "old_children_removed_before_rebuild",
+      "pass": true,
+      "detail": "removed previous managed page children: 11"
+    },
+    {
+      "group": "rerun",
+      "name": "style_parameters_rewritten_and_rebound",
+      "pass": true,
+      "detail": "columns=12 gutter=24 rows=112; all 8 gridStyleId bindings present after rebuild"
+    },
+    {
+      "group": "rerun",
+      "name": "second_report_still_8_8_3",
+      "pass": true,
+      "detail": "8 styles / 8 demos / 3 spec frames"
+    },
+    {
+      "group": "rerun",
+      "name": "duplicate_same_name_style_removed",
+      "pass": true,
+      "detail": "local styles=8, pages=2, frames=11; duplicate cleanup logged"
+    },
+    {
+      "group": "rerun",
+      "name": "unrelated_local_style_preserved",
+      "pass": true,
+      "detail": "adding one unrelated style leaves 9 total local styles; unrelated one is not deleted"
+    }
+  ]
+}

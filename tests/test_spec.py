@@ -88,9 +88,28 @@ class GridSpecTests(unittest.TestCase):
             self.assertIn('data-kind="column"', text)
 
     def test_pdf_marks_card_bleed_and_safe(self):
-        text = (ROOT / "spec" / "grid-spec.pdf").read_text(encoding="latin-1", errors="replace")
-        self.assertIn("bleed 2 mm, safe 4 mm", text)
-        self.assertIn("800 x 2000", text)
+        raw = (ROOT / "spec" / "grid-spec.pdf").read_bytes()
+        if b"MEMBER SPACE PLATFORM" in raw[:4096]:
+            text = raw.decode("latin-1", errors="replace")
+            self.assertIn("bleed 2 mm, safe 4 mm", text)
+            self.assertIn("800 x 2000", text)
+        else:
+            text = " ".join("\n".join(check_all.extract_pdf_pages()).split())
+            self.assertIn("P-Card-90x54mm 90 × 54 2 4 四周 4 82 × 46", text)
+            self.assertIn("800 × 2000", text)
+
+    def test_figma_pdf_is_complete_and_has_no_placeholder_tokens(self):
+        raw = (ROOT / "spec" / "grid-spec.pdf").read_bytes()
+        self.assertNotIn(b"MEMBER SPACE PLATFORM", raw[:4096])
+        pages = check_all.extract_pdf_pages()
+        text = "\n".join(pages)
+        self.assertEqual(len(pages), 11)
+        self.assertIn("版式网格规范", pages[0])
+        self.assertIn("800 × 2000", pages[-1])
+        for token in ("undefined", "NaN", "[object Object]"):
+            self.assertNotIn(token, text)
+        for style in self.styles:
+            self.assertIn(style["name"], pages[2])
 
 
 if __name__ == "__main__":

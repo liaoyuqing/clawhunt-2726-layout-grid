@@ -146,14 +146,29 @@ PASS margins-rollup-800x2000 | margins={'top': 60, 'right': 40, 'bottom': 40, 'l
 PASS bleed-positive-rollup-800x2000 | bleed=10 mm
 PASS safe-positive-rollup-800x2000 | safe=50 mm
 PASS bleed-vs-trim-rollup-800x2000 | bleed=10 trim=800x2000
-PASS pdf-exists | bytes=9077
-PASS pdf-marks-a4-portrait | P-A4-Portrait-210x297mm: bleed 3 mm, safe 5 mm, content 186 x 267 mm
-PASS pdf-marks-a4-landscape | P-A4-Landscape-297x210mm: bleed 3 mm, safe 5 mm, content 267 x 186 mm
-PASS pdf-marks-card-90x54 | P-Card-90x54mm: bleed 2 mm, safe 4 mm, content 82 x 46 mm
-PASS pdf-marks-a3-poster | P-A3-Poster-297x420mm: bleed 3 mm, safe 10 mm, content 257 x 380 mm
-PASS pdf-marks-rollup-800x2000 | P-Rollup-800x2000mm: bleed 10 mm, safe 50 mm, content 720 x 1900 mm
+PASS pdf-exists | bytes=4070051
+PASS pdf-marks-a4-portrait | P-A4-Portrait-210x297mm: trim, bleed, safe and content mm in real Figma PDF
+PASS pdf-marks-a4-landscape | P-A4-Landscape-297x210mm: trim, bleed, safe and content mm in real Figma PDF
+PASS pdf-marks-card-90x54 | P-Card-90x54mm: trim, bleed, safe and content mm in real Figma PDF
+PASS pdf-marks-a3-poster | P-A3-Poster-297x420mm: trim, bleed, safe and content mm in real Figma PDF
+PASS pdf-marks-rollup-800x2000 | P-Rollup-800x2000mm: trim, bleed, safe and content mm in real Figma PDF
 PASS card-bleed-2 | bleed=2 mm
 PASS card-safe-4 | safe=4 mm
 PASS rollup-800x2000 | trim=800x2000 mm
-PASS rollup-mm-in-pdf | 800 x 2000 present
-PASS units-mm | mm-mentions=19
+PASS rollup-mm-in-pdf | 800 × 2000 present
+PASS units-mm | mm-mentions=60
+
+# FIGMA-PLUGIN-MOCK
+Scope: pure model + mock API only; NOT Figma runtime evidence.
+Figma plugin pure mock checks: 170/170 passed
+Scope: model + documented-API mock only; NOT Figma Desktop runtime evidence.
+Plugin: 197164 bytes; first run stats: created pages=1, grid styles=8, SVG imports=8, native text nodes=276; fonts=Noto Sans SC
+After reruns: local styles (incl. final unrelated test) = 9; sample first style id=G:0003
+PASS
+
+# FIGMA-RUNTIME-EVIDENCE
+Scope: real Figma Desktop local run, verified against recorded hashes.
+Figma Desktop runtime evidence checks: 99/99 passed (docs\checks\ac1-figma-evidence.json)
+Evidence: 2726-layout-grid.fig=418929B, grid-spec.pdf=4070051B, figma-overview.png=385465B, figma-local-styles.png=385979B, figma-demo-desktop.png=410839B, figma-demo-print.png=403119B, figma-spec-page.png=449128B
+PDF: pages=11, cjk_chars=1475, producer=Figma
+PASS

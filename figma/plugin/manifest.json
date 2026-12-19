@@ -1,0 +1,15 @@
+{
+  "name": "ClawHunt 2726 · 版式网格规范生成器",
+  "id": "clawhunt-2726-layout-grid-builder",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}
